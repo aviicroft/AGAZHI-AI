@@ -1,0 +1,23 @@
+INFO:     Started server process [14788]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8080 (Press CTRL+C to quit)
+INFO:     {"method": "GET", "status": 200}
+INFO:     {"method": "GET", "status": 200}
+127.0.0.1 - - [27/Dec/2026 20:35:17] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:35:17] "GET / HTTP/1.1" 200 -
+INFO:     {"method": "POST", "status": 200}
+INFO:     {"method": "POST", "status": 200}
+INFO:     {"method": "GET", "status": 200}
+sqlite startup 1 passed
+INFO:     Started server process [28352]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8080 (Press CTRL+C to quit)
+INFO:     {"method": "GET", "status": 200}
+INFO:     {"method": "GET", "status": 200}
+127.0.0.1 - - [27/Dec/2026 20:35:19] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:35:19] "GET / HTTP/1.1" 200 -
+INFO:     {"method": "POST", "status": 200}
+INFO:     {"method": "GET", "status": 200}
+sqlite startup 2 passed

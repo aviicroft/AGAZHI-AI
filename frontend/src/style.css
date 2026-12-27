@@ -1,0 +1,259 @@
+@import "tailwindcss";
+:root {
+  color-scheme: dark;
+  background: #08111e;
+  color: #eaf1fc;
+  font:
+    15px/1.5 "Segoe UI",
+    sans-serif;
+  --line: #23364a;
+  --mint: #55e0ce;
+}
+.shell {
+  display: grid;
+  grid-template-columns: 235px 1fr;
+}
+aside {
+  background: #0d1929;
+  border-right: 1px solid var(--line);
+  padding: 24px 16px;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  overflow: auto;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 21px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+  margin-bottom: 26px;
+}
+.brand svg,
+em,
+.badge {
+  color: var(--mint);
+  font-style: normal;
+}
+small {
+  display: block;
+  font-size: 12px;
+  color: #92acc2;
+  letter-spacing: 0.25px;
+  margin: 4px 0;
+}
+nav a,
+.row,
+button,
+header,
+.search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+nav a {
+  padding: 9px 13px;
+  border-radius: 7px;
+  color: #a9bdd1;
+  font-size: 14px;
+}
+nav a.active,
+nav a:hover {
+  background: #10353e;
+  color: var(--mint);
+}
+nav {
+  margin-bottom: 24px;
+}
+main {
+  padding: 0 5% 60px;
+  min-width: 0;
+}
+header {
+  height: 74px;
+  border-bottom: 1px solid var(--line);
+  justify-content: space-between;
+  color: #b3c6db;
+  font-size: 13px;
+}
+.badge,
+.tag {
+  font: 12px "Segoe UI";
+  background: #103139;
+  border: 1px solid #1b5459;
+  border-radius: 30px;
+  padding: 6px 12px;
+  display: inline-block;
+}
+.tag {
+  background: #172c43;
+  color: #adcffc;
+  border-color: #29445d;
+  margin-left: auto;
+}
+.row {
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.heading {
+  margin-top: 32px;
+}
+h1 {
+  font-size: 30px;
+  letter-spacing: -1px;
+  font-weight: 650;
+  margin-right: auto;
+}
+h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+p {
+  margin: 10px 0 20px;
+  color: #a2b6cc;
+}
+section,
+.stat {
+  border: 1px solid var(--line);
+  background: #0f1d2f;
+  border-radius: 14px;
+  padding: 24px;
+  margin-top: 20px;
+  overflow-wrap: anywhere;
+}
+.stat {
+  display: block;
+  text-align: left;
+  color: #b2cce0;
+  font-weight: 400;
+}
+.stat b {
+  display: block;
+  font-size: 32px;
+  color: white;
+  margin-top: 8px;
+}
+button,
+input,
+select {
+  border-radius: 7px;
+  background: #091624;
+  padding: 10px 14px;
+  border: 1px solid #30445b;
+  max-width: 100%;
+}
+input,
+select {
+  min-width: 0;
+}
+button {
+  background: #1a3049;
+  cursor: pointer;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+button:hover {
+  border-color: var(--mint);
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.primary {
+  color: #03282c;
+  background: var(--mint);
+}
+form {
+  display: grid;
+  gap: 14px;
+  margin: 18px 0;
+}
+label:not(.row) {
+  display: grid;
+  gap: 6px;
+  color: #bdd0df;
+  text-transform: capitalize;
+}
+article {
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+}
+.search {
+  display: flex !important;
+  max-width: 380px;
+  margin: 12px 0 20px;
+}
+.search input,
+.row input:not([type="checkbox"]) {
+  flex: 1;
+}
+blockquote {
+  margin: 16px 0;
+  padding: 10px 16px;
+  background: #0b1727;
+  border-left: 2px solid #319c9a;
+  white-space: pre-wrap;
+}
+code {
+  font-size: 12px;
+  color: #9bc6d5;
+}
+summary {
+  cursor: pointer;
+  padding: 8px;
+}
+.login {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+.login section {
+  width: min(440px, 100%);
+  padding: 36px;
+}
+.login button {
+  margin: 8px 0;
+}
+[role="alert"] {
+  background: #512636;
+  color: #ffdcd9;
+  padding: 14px;
+  border-radius: 8px;
+}
+@media (max-width: 800px) {
+  .shell {
+    display: block;
+  }
+  aside {
+    position: static;
+    height: auto;
+    padding: 12px;
+  }
+  nav {
+    display: flex;
+    overflow: auto;
+    white-space: nowrap;
+    margin: 10px 0;
+  }
+  .brand {
+    margin: 0;
+  }
+  aside button {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+  }
+  section {
+    padding: 15px;
+  }
+  header {
+    height: auto;
+    padding: 12px 0;
+    flex-wrap: wrap;
+  }
+}

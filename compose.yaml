@@ -1,0 +1,60 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: agazhi
+      POSTGRES_USER: agazhi
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}
+    volumes: ["records:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD","pg_isready","-U","agazhi"]
+      interval: 5s
+      retries: 12
+      timeout: 4s
+  backend:
+    build: backend
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgresql+psycopg://agazhi:${POSTGRES_PASSWORD}@db/agazhi
+      SHOP_NETWORK: compose
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Set ADMIN_PASSWORD}
+    depends_on:
+      db: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/api/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+  frontend:
+    build: frontend
+    ports: ["127.0.0.1:8080:80"]
+    depends_on:
+      backend: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD","wget","-q","-O","-","http://127.0.0.1/"]
+      interval: 15s
+      timeout: 5s
+      retries: 6
+  shop-a:
+    build: test-sites
+    command: ["A","8101","0.0.0.0"]
+    ports: ["127.0.0.1:8101:8101"]
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request;urllib.request.urlopen('http://127.0.0.1:8101')"]
+      interval: 15s
+      timeout: 5s
+      retries: 6
+  shop-b:
+    build: test-sites
+    command: ["B","8102","0.0.0.0"]
+    ports: ["127.0.0.1:8102:8102"]
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request;urllib.request.urlopen('http://127.0.0.1:8102')"]
+      interval: 15s
+      timeout: 5s
+      retries: 6
+volumes:
+  records: {}

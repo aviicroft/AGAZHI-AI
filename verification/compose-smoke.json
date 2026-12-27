@@ -1,0 +1,8 @@
+{
+  "database": "postgresql",
+  "messages": 4,
+  "shops": [
+    "Shop A",
+    "Shop B"
+  ]
+}

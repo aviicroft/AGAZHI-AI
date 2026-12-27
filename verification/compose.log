@@ -1,0 +1,1299 @@
+ Image agazhi_verify-shop-a Building 
+ Image agazhi_verify-shop-b Building 
+ Image agazhi_verify-backend Building 
+ Image agazhi_verify-frontend Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.21kB done
+#1 DONE 0.0s
+
+#2 [backend internal] load build definition from Dockerfile
+#2 transferring dockerfile: 666B done
+#2 DONE 0.0s
+
+#3 [shop-a internal] load build definition from Dockerfile
+#3 transferring dockerfile: 127B 0.0s done
+#3 DONE 0.0s
+
+#4 [frontend internal] load build definition from Dockerfile
+#4 transferring dockerfile: 256B done
+#4 DONE 0.0s
+
+#5 [shop-b internal] load metadata for docker.io/library/python:3.12-slim
+#5 DONE 3.4s
+
+#6 [frontend internal] load metadata for docker.io/library/node:24-alpine
+#6 DONE 3.4s
+
+#7 [backend internal] load .dockerignore
+#7 transferring context: 88B done
+#7 DONE 0.0s
+
+#8 [shop-b internal] load .dockerignore
+#8 transferring context: 2B done
+#8 DONE 0.0s
+
+#9 [frontend internal] load metadata for docker.io/library/nginx:alpine
+#9 DONE 3.4s
+
+#10 [frontend internal] load .dockerignore
+#10 transferring context: 59B done
+#10 DONE 0.0s
+
+#11 [shop-b internal] load build context
+#11 transferring context: 29B done
+#11 DONE 0.0s
+
+#12 [frontend internal] load build context
+#12 DONE 0.0s
+
+#13 [shop-a 1/2] FROM docker.io/library/python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
+#13 resolve docker.io/library/python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 0.0s done
+#13 DONE 0.0s
+
+#14 [backend  2/10] WORKDIR /srv
+#14 CACHED
+
+#15 [shop-b 2/2] COPY shop.py /shop.py
+#15 CACHED
+
+#16 [backend internal] load build context
+#16 transferring context: 43.29kB done
+#16 DONE 0.0s
+
+#17 [shop-b] exporting to image
+#17 exporting layers done
+#17 exporting manifest sha256:86da5f290933c27bcaaf0e414abf6ef1204375322bb4d104e6a6d7dce88810cd
+#17 ...
+
+#18 [frontend build 1/6] FROM docker.io/library/node:24-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f
+#18 resolve docker.io/library/node:24-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f 0.1s done
+#18 DONE 0.1s
+
+#19 [frontend stage-1 1/3] FROM docker.io/library/nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
+#19 resolve docker.io/library/nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8 0.1s done
+#19 DONE 0.1s
+
+#12 [frontend internal] load build context
+#12 transferring context: 33.07kB done
+#12 DONE 0.0s
+
+#20 [frontend build 3/6] COPY package*.json .
+#20 CACHED
+
+#21 [frontend build 2/6] WORKDIR /srv
+#21 CACHED
+
+#22 [frontend build 4/6] RUN npm ci
+#22 CACHED
+
+#17 [shop-b] exporting to image
+#17 exporting manifest sha256:86da5f290933c27bcaaf0e414abf6ef1204375322bb4d104e6a6d7dce88810cd 0.0s done
+#17 exporting config sha256:8689fd5a7672cd450426106880c899307ab3e37022f6ba91833c282cb3094286 0.0s done
+#17 exporting attestation manifest sha256:3287f97ed31d782ae11707c9560e3c076e6e615d975fbe5315636b08d9657106
+#17 ...
+
+#23 [frontend build 5/6] COPY . .
+#23 DONE 0.1s
+
+#17 [shop-b] exporting to image
+#17 exporting attestation manifest sha256:3287f97ed31d782ae11707c9560e3c076e6e615d975fbe5315636b08d9657106 0.0s done
+#17 exporting manifest list sha256:cb9a37fe1b5d1120225320d1b6017fa11f6b034df8ebd81f2cc110d085b47af1 0.1s done
+#17 naming to docker.io/library/agazhi_verify-shop-b:latest done
+#17 unpacking to docker.io/library/agazhi_verify-shop-b:latest 0.0s done
+#17 DONE 0.3s
+
+#24 [shop-a] exporting to image
+#24 exporting layers done
+#24 exporting manifest sha256:495eac010d79a7469b82b539c8fc8786b8add046e96b4a28487b5c7f658a1db7 0.0s done
+#24 exporting config sha256:8287dd73d1d639d66675f1718c7c451dfbe13c42d4e715eca78a3ea6f4f95888 0.0s done
+#24 exporting attestation manifest sha256:e02ca2bb6dfe2073e489d210a696076a798ae866c686e87d9bb2b45a1e9afca2 0.1s done
+#24 exporting manifest list sha256:8846d626450dfbf6370d2de845a9c5d93d5e11ba53894fbf009e241a33d6e763 0.0s done
+#24 naming to docker.io/library/agazhi_verify-shop-a:latest 0.0s done
+#24 unpacking to docker.io/library/agazhi_verify-shop-a:latest 0.0s done
+#24 DONE 0.2s
+
+#25 [frontend build 6/6] RUN npm run build
+#25 ...
+
+#26 [shop-a] resolving provenance for metadata file
+#26 DONE 0.0s
+
+#27 [shop-b] resolving provenance for metadata file
+#27 DONE 0.0s
+
+#28 [backend  3/10] RUN apt-get update && apt-get install -y --no-install-recommends libatomic1 ca-certificates
+#28 1.048 Hit:1 http://deb.debian.org/debian trixie InRelease
+#28 1.111 Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+#28 1.324 Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+#28 1.417 Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+#28 ...
+
+#25 [frontend build 6/6] RUN npm run build
+#25 1.124 
+#25 1.124 > build
+#25 1.124 > tsc && vite build
+#25 1.124 
+#25 2.183 vite v8.4.6 building client environment for production...
+#25 2.199 transforming...
+#25 2.635 ✓ 3008 modules transformed.
+#25 2.830 rendering chunks...
+#25 3.105 computing gzip size...
+#25 3.124 dist/index.html                     0.37 kB │ gzip:   0.28 kB
+#25 3.124 dist/assets/index-DYyN0ECJ.css     23.96 kB │ gzip:   5.19 kB
+#25 3.124 dist/assets/index-CzxHyiyq.js   1,059.16 kB │ gzip: 325.48 kB
+#25 3.124 
+#25 3.126 [plugin builtin:vite-reporter] 
+#25 3.126 (!) Some chunks are larger than 500 kB after minification. Consider:
+#25 3.126 - Using dynamic import() to code-split the application
+#25 3.126 - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+#25 3.126 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+#25 3.127 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useInfiniteQuery.js" may not be preserved when bundling.
+#25 3.127    ╭─[ node_modules/@tanstack/react-query/build/modern/useInfiniteQuery.js:1:1 ]
+#25 3.127    │
+#25 3.127  1 │ "use client";
+#25 3.127    │ ──────┬──────  
+#25 3.127    │       ╰──────── module level directive may not be preserved
+#25 3.127    │ 
+#25 3.127    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.127 ───╯
+#25 3.127 
+#25 3.127 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/IsRestoringProvider.js" may not be preserved when bundling.
+#25 3.127    ╭─[ node_modules/@tanstack/react-query/build/modern/IsRestoringProvider.js:1:1 ]
+#25 3.127    │
+#25 3.127  1 │ "use client";
+#25 3.127    │ ──────┬──────  
+#25 3.127    │       ╰──────── module level directive may not be preserved
+#25 3.127    │ 
+#25 3.127    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.127 ───╯
+#25 3.127 
+#25 3.128 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/HydrationBoundary.js" may not be preserved when bundling.
+#25 3.128    ╭─[ node_modules/@tanstack/react-query/build/modern/HydrationBoundary.js:1:1 ]
+#25 3.128    │
+#25 3.128  1 │ "use client";
+#25 3.128    │ ──────┬──────  
+#25 3.128    │       ╰──────── module level directive may not be preserved
+#25 3.128    │ 
+#25 3.128    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.128 ───╯
+#25 3.128 
+#25 3.128 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useSuspenseInfiniteQuery.js" may not be preserved when bundling.
+#25 3.128    ╭─[ node_modules/@tanstack/react-query/build/modern/useSuspenseInfiniteQuery.js:1:1 ]
+#25 3.128    │
+#25 3.128  1 │ "use client";
+#25 3.128    │ ──────┬──────  
+#25 3.128    │       ╰──────── module level directive may not be preserved
+#25 3.128    │ 
+#25 3.128    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.128 ───╯
+#25 3.128 
+#25 3.128 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useBaseQuery.js" may not be preserved when bundling.
+#25 3.128    ╭─[ node_modules/@tanstack/react-query/build/modern/useBaseQuery.js:1:1 ]
+#25 3.128    │
+#25 3.128  1 │ "use client";
+#25 3.128    │ ──────┬──────  
+#25 3.128    │       ╰──────── module level directive may not be preserved
+#25 3.128    │ 
+#25 3.128    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.128 ───╯
+#25 3.128 
+#25 3.129 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useQuery.js" may not be preserved when bundling.
+#25 3.129    ╭─[ node_modules/@tanstack/react-query/build/modern/useQuery.js:1:1 ]
+#25 3.129    │
+#25 3.129  1 │ "use client";
+#25 3.129    │ ──────┬──────  
+#25 3.129    │       ╰──────── module level directive may not be preserved
+#25 3.129    │ 
+#25 3.129    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.129 ───╯
+#25 3.129 
+#25 3.129 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/react-router/dist/development/index.mjs" may not be preserved when bundling.
+#25 3.129     ╭─[ node_modules/react-router/dist/development/index.mjs:11:1 ]
+#25 3.129     │
+#25 3.129  11 │ "use client";
+#25 3.129     │ ──────┬──────  
+#25 3.129     │       ╰──────── module level directive may not be preserved
+#25 3.129     │ 
+#25 3.129     │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.129 ────╯
+#25 3.129 
+#25 3.130 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useSuspenseQuery.js" may not be preserved when bundling.
+#25 3.130    ╭─[ node_modules/@tanstack/react-query/build/modern/useSuspenseQuery.js:1:1 ]
+#25 3.130    │
+#25 3.130  1 │ "use client";
+#25 3.130    │ ──────┬──────  
+#25 3.130    │       ╰──────── module level directive may not be preserved
+#25 3.130    │ 
+#25 3.130    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.130 ───╯
+#25 3.130 
+#25 3.130 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/QueryErrorResetBoundary.js" may not be preserved when bundling.
+#25 3.130    ╭─[ node_modules/@tanstack/react-query/build/modern/QueryErrorResetBoundary.js:1:1 ]
+#25 3.130    │
+#25 3.130  1 │ "use client";
+#25 3.130    │ ──────┬──────  
+#25 3.130    │       ╰──────── module level directive may not be preserved
+#25 3.130    │ 
+#25 3.130    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.130 ───╯
+#25 3.130 
+#25 3.130 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useSuspenseQueries.js" may not be preserved when bundling.
+#25 3.130    ╭─[ node_modules/@tanstack/react-query/build/modern/useSuspenseQueries.js:1:1 ]
+#25 3.130    │
+#25 3.130  1 │ "use client";
+#25 3.130    │ ──────┬──────  
+#25 3.130    │       ╰──────── module level directive may not be preserved
+#25 3.130    │ 
+#25 3.130    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.130 ───╯
+#25 3.130 
+#25 3.131 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useMutation.js" may not be preserved when bundling.
+#25 3.131    ╭─[ node_modules/@tanstack/react-query/build/modern/useMutation.js:1:1 ]
+#25 3.131    │
+#25 3.131  1 │ "use client";
+#25 3.131    │ ──────┬──────  
+#25 3.131    │       ╰──────── module level directive may not be preserved
+#25 3.131    │ 
+#25 3.131    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.131 ───╯
+#25 3.131 
+#25 3.131 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useQueries.js" may not be preserved when bundling.
+#25 3.131    ╭─[ node_modules/@tanstack/react-query/build/modern/useQueries.js:1:1 ]
+#25 3.131    │
+#25 3.131  1 │ "use client";
+#25 3.131    │ ──────┬──────  
+#25 3.131    │       ╰──────── module level directive may not be preserved
+#25 3.131    │ 
+#25 3.131    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.131 ───╯
+#25 3.131 
+#25 3.131 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useIsFetching.js" may not be preserved when bundling.
+#25 3.131    ╭─[ node_modules/@tanstack/react-query/build/modern/useIsFetching.js:1:1 ]
+#25 3.131    │
+#25 3.131  1 │ "use client";
+#25 3.131    │ ──────┬──────  
+#25 3.131    │       ╰──────── module level directive may not be preserved
+#25 3.131    │ 
+#25 3.131    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.131 ───╯
+#25 3.131 
+#25 3.131 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/errorBoundaryUtils.js" may not be preserved when bundling.
+#25 3.131    ╭─[ node_modules/@tanstack/react-query/build/modern/errorBoundaryUtils.js:1:1 ]
+#25 3.131    │
+#25 3.131  1 │ "use client";
+#25 3.131    │ ──────┬──────  
+#25 3.131    │       ╰──────── module level directive may not be preserved
+#25 3.131    │ 
+#25 3.131    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.131 ───╯
+#25 3.131 
+#25 3.131 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useMutationState.js" may not be preserved when bundling.
+#25 3.131    ╭─[ node_modules/@tanstack/react-query/build/modern/useMutationState.js:1:1 ]
+#25 3.131    │
+#25 3.131  1 │ "use client";
+#25 3.131    │ ──────┬──────  
+#25 3.131    │       ╰──────── module level directive may not be preserved
+#25 3.131    │ 
+#25 3.131    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.131 ───╯
+#25 3.131 
+#25 3.132 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/react-router/dist/development/dom-export.mjs" may not be preserved when bundling.
+#25 3.132     ╭─[ node_modules/react-router/dist/development/dom-export.mjs:11:1 ]
+#25 3.132     │
+#25 3.132  11 │ "use client";
+#25 3.132     │ ──────┬──────  
+#25 3.132     │       ╰──────── module level directive may not be preserved
+#25 3.132     │ 
+#25 3.132     │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.132 ────╯
+#25 3.132 
+#25 3.132 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/QueryClientProvider.js" may not be preserved when bundling.
+#25 3.132    ╭─[ node_modules/@tanstack/react-query/build/modern/QueryClientProvider.js:1:1 ]
+#25 3.132    │
+#25 3.132  1 │ "use client";
+#25 3.132    │ ──────┬──────  
+#25 3.132    │       ╰──────── module level directive may not be preserved
+#25 3.132    │ 
+#25 3.132    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.132 ───╯
+#25 3.132 
+#25 3.133 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/@xyflow/react/dist/index.js" may not be preserved when bundling.
+#25 3.133    ╭─[ node_modules/@xyflow/react/dist/index.js:1:1 ]
+#25 3.133    │
+#25 3.133  1 │ "use client";
+#25 3.133    │ ──────┬──────  
+#25 3.133    │       ╰──────── module level directive may not be preserved
+#25 3.133    │ 
+#25 3.133    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.133 ───╯
+#25 3.133 
+#25 3.133 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use no memo" in "node_modules/react-compiler-runtime/dist/index.js" may not be preserved when bundling.
+#25 3.133     ╭─[ node_modules/react-compiler-runtime/dist/index.js:14:1 ]
+#25 3.133     │
+#25 3.133  14 │ "use no memo";
+#25 3.133     │ ───────┬──────  
+#25 3.133     │        ╰──────── module level directive may not be preserved
+#25 3.133     │ 
+#25 3.133     │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.133 ────╯
+#25 3.133 
+#25 3.133 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/lucide-react/dist/esm/context.mjs" may not be preserved when bundling.
+#25 3.133    ╭─[ node_modules/lucide-react/dist/esm/context.mjs:2:1 ]
+#25 3.133    │
+#25 3.133  2 │ "use client";
+#25 3.133    │ ──────┬──────  
+#25 3.133    │       ╰──────── module level directive may not be preserved
+#25 3.133    │ 
+#25 3.133    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.133 ───╯
+#25 3.133 
+#25 3.133 [MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/lucide-react/dist/esm/Icon.mjs" may not be preserved when bundling.
+#25 3.133    ╭─[ node_modules/lucide-react/dist/esm/Icon.mjs:2:1 ]
+#25 3.133    │
+#25 3.133  2 │ "use client";
+#25 3.133    │ ──────┬──────  
+#25 3.133    │       ╰──────── module level directive may not be preserved
+#25 3.133    │ 
+#25 3.133    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+#25 3.133 ───╯
+#25 3.133 
+#25 3.135 ✓ built in 948ms
+#25 DONE 3.2s
+
+#28 [backend  3/10] RUN apt-get update && apt-get install -y --no-install-recommends libatomic1 ca-certificates
+#28 ...
+
+#29 [frontend stage-1 2/3] COPY nginx.conf /etc/nginx/conf.d/default.conf
+#29 CACHED
+
+#30 [frontend stage-1 3/3] COPY --from=build /srv/dist /usr/share/nginx/html
+#30 DONE 0.1s
+
+#31 [frontend] exporting to image
+#31 exporting layers 0.2s done
+#31 exporting manifest sha256:ea58154d712328339e530204fe1808a5aa8d43c5184398a393f63c502897e5a9 0.0s done
+#31 exporting config sha256:005bcc487f19c61ebbd57b22edbfd3bf7a8bea77212c0addc9edbb7e5229acb7 0.0s done
+#31 exporting attestation manifest sha256:3f4b52f004da0317d46e4cf592540320c93339177474f80085ca019f4428cfe9 0.0s done
+#31 exporting manifest list sha256:8a6bda690009821a74efc6c7e93ec3a8c7542bc2352165ed4a0a4b59989f6198 0.0s done
+#31 naming to docker.io/library/agazhi_verify-frontend:latest
+#31 naming to docker.io/library/agazhi_verify-frontend:latest done
+#31 unpacking to docker.io/library/agazhi_verify-frontend:latest 0.1s done
+#31 DONE 0.4s
+
+#28 [backend  3/10] RUN apt-get update && apt-get install -y --no-install-recommends libatomic1 ca-certificates
+#28 ...
+
+#32 [frontend] resolving provenance for metadata file
+#32 DONE 0.0s
+
+#28 [backend  3/10] RUN apt-get update && apt-get install -y --no-install-recommends libatomic1 ca-certificates
+#28 5.713 Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1108 B]
+#28 5.831 Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [322 kB]
+#28 6.385 Fetched 10.1 MB in 6s (1737 kB/s)
+#28 6.385 Reading package lists...
+#28 7.271 Reading package lists...
+#28 7.929 Building dependency tree...
+#28 8.147 Reading state information...
+#28 8.463 ca-certificates is already the newest version (20250419+deb13u1).
+#28 8.463 The following NEW packages will be installed:
+#28 8.465   libatomic1
+#28 8.663 0 upgraded, 1 newly installed, 0 to remove and 0 not upgraded.
+#28 8.663 Need to get 9308 B of archives.
+#28 8.663 After this operation, 46.1 kB of additional disk space will be used.
+#28 8.663 Get:1 http://deb.debian.org/debian trixie/main amd64 libatomic1 amd64 14.2.0-19 [9308 B]
+#28 8.928 debconf: unable to initialize frontend: Dialog
+#28 8.928 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#28 8.928 debconf: falling back to frontend: Readline
+#28 8.929 debconf: unable to initialize frontend: Readline
+#28 8.929 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 1.)
+#28 8.929 debconf: falling back to frontend: Teletype
+#28 8.937 debconf: unable to initialize frontend: Teletype
+#28 8.937 debconf: (This frontend requires a controlling tty.)
+#28 8.937 debconf: falling back to frontend: Noninteractive
+#28 9.846 Fetched 9308 B in 0s (53.8 kB/s)
+#28 9.909 Selecting previously unselected package libatomic1:amd64.
+#28 9.909 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 5657 files and directories currently installed.)
+#28 9.959 Preparing to unpack .../libatomic1_14.2.0-19_amd64.deb ...
+#28 9.971 Unpacking libatomic1:amd64 (14.2.0-19) ...
+#28 10.03 Setting up libatomic1:amd64 (14.2.0-19) ...
+#28 10.05 Processing triggers for libc-bin (2.41-12+deb13u6) ...
+#28 DONE 10.2s
+
+#33 [backend  4/10] COPY requirements.txt .
+#33 DONE 0.1s
+
+#34 [backend  5/10] RUN pip install --no-cache-dir uv==0.14.0 && uv pip install --system --no-cache -r requirements.txt
+#34 2.941 Collecting uv==0.14.0
+#34 3.386   Downloading uv-0.14.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (11 kB)
+#34 3.515 Downloading uv-0.14.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (17.8 MB)
+#34 8.384    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 17.8/17.8 MB 3.8 MB/s eta 0:00:00
+#34 8.404 Installing collected packages: uv
+#34 8.579 Successfully installed uv-0.14.0
+#34 8.579 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#34 8.959 
+#34 8.959 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+#34 8.959 [notice] To update, run: pip install --upgrade pip
+#34 9.097 Using Python 3.12.16 environment at: /usr/local
+#34 41.52 Resolved 52 packages in 32.41s
+#34 41.81 Downloading pillow (6.8MiB)
+#34 41.81 Downloading psycopg-binary (3.7MiB)
+#34 41.83 Downloading ruff (10.2MiB)
+#34 41.85 Downloading playwright (52.2MiB)
+#34 41.85 Downloading pygments (1.2MiB)
+#34 41.85 Downloading reportlab (1.9MiB)
+#34 41.85 Downloading pydantic-core (2.2MiB)
+#34 41.86 Downloading sqlalchemy (4.5MiB)
+#34 48.79  Downloaded pygments
+#34 49.75  Downloaded reportlab
+#34 49.93  Downloaded pydantic-core
+#34 51.31  Downloaded psycopg-binary
+#34 52.00  Downloaded sqlalchemy
+#34 52.93  Downloaded pillow
+#34 54.37  Downloaded ruff
+#34 62.74  Downloaded playwright
+#34 62.74 Prepared 52 packages in 21.22s
+#34 62.80 Installed 52 packages in 63ms
+#34 62.80  + alembic==1.20.1
+#34 62.80  + annotated-doc==0.0.7
+#34 62.80  + annotated-types==0.8.0
+#34 62.80  + anyio==4.16.0
+#34 62.80  + argon2-cffi==25.1.0
+#34 62.80  + argon2-cffi-bindings==26.2.0
+#34 62.80  + certifi==2026.11.20
+#34 62.80  + cffi==2.1.1
+#34 62.80  + charset-normalizer==3.5.3
+#34 62.80  + click==8.5.1
+#34 62.80  + colorama==0.4.6
+#34 62.80  + coverage==7.18.1
+#34 62.80  + et-xmlfile==2.0.0
+#34 62.80  + fastapi==0.169.0
+#34 62.80  + greenlet==3.5.6
+#34 62.80  + h11==0.16.0
+#34 62.80  + httpcore==1.0.9
+#34 62.80  + httptools==0.9.0
+#34 62.80  + httpx==0.29.0
+#34 62.80  + idna==3.22
+#34 62.80  + iniconfig==2.3.1
+#34 62.80  + mako==1.4.3
+#34 62.80  + markupsafe==3.0.4
+#34 62.80  + openpyxl==3.1.5
+#34 62.80  + opentelemetry-api==1.46.2
+#34 62.80  + packaging==26.4
+#34 62.80  + pillow==13.0.0
+#34 62.80  + playwright==1.66.1
+#34 62.80  + pluggy==1.7.0
+#34 62.80  + psycopg==3.3.11
+#34 62.80  + psycopg-binary==3.3.11
+#34 62.80  + pycparser==3.12
+#34 62.80  + pydantic==2.14.4
+#34 62.80  + pydantic-core==2.50.5
+#34 62.80  + pygments==2.21.1
+#34 62.80  + pyjwt==2.15.1
+#34 62.80  + pypdf==7.4.2
+#34 62.80  + pytest==9.2.0
+#34 62.80  + pytest-asyncio==1.5.0
+#34 62.80  + pytest-cov==7.1.0
+#34 62.80  + python-dotenv==1.2.5
+#34 62.80  + pyyaml==6.0.5
+#34 62.80  + reportlab==5.2.0
+#34 62.80  + ruff==0.17.8
+#34 62.81  + sqlalchemy==2.1.10
+#34 62.81  + starlette==1.11.2
+#34 62.81  + typing-extensions==4.16.0
+#34 62.81  + typing-inspection==0.4.5
+#34 62.81  + tzdata==2026.6
+#34 62.81  + uvicorn==0.58.0
+#34 62.81  + watchfiles==1.3.0
+#34 62.81  + websockets==17.4
+#34 DONE 63.2s
+
+#35 [backend  6/10] RUN python -m playwright install-deps chromium
+#35 0.573 Installing dependencies...
+#35 0.801 Hit:1 http://deb.debian.org/debian trixie InRelease
+#35 0.891 Hit:2 http://deb.debian.org/debian trixie-updates InRelease
+#35 0.971 Hit:3 http://deb.debian.org/debian-security trixie-security InRelease
+#35 0.991 Reading package lists...
+#35 1.519 Reading package lists...
+#35 2.019 Building dependency tree...
+#35 2.191 Reading state information...
+#35 2.434 The following additional packages will be installed:
+#35 2.434   at-spi2-common fontconfig fontconfig-config libasound2-data libavahi-client3
+#35 2.435   libavahi-common-data libavahi-common3 libbrotli1 libcom-err2 libdatrie1
+#35 2.435   libdrm-amdgpu1 libdrm-common libdrm-intel1 libedit2 libelf1t64 libexpat1
+#35 2.435   libfontenc1 libfribidi0 libgl1 libgl1-mesa-dri libglvnd0 libglx-mesa0
+#35 2.435   libglx0 libgnutls30t64 libgraphite2-3 libgssapi-krb5-2 libharfbuzz0b libice6
+#35 2.435   libidn2-0 libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libllvm19
+#35 2.436   libp11-kit0 libpciaccess0 libpixman-1-0 libpng16-16t64 libsensors-config
+#35 2.436   libsensors5 libsm6 libtasn1-6 libthai-data libthai0 libunistring5 libunwind8
+#35 2.436   libvulkan1 libwayland-server0 libx11-data libx11-xcb1 libxau6 libxaw7
+#35 2.436   libxcb-dri3-0 libxcb-glx0 libxcb-present0 libxcb-randr0 libxcb-render0
+#35 2.436   libxcb-shm0 libxcb-sync1 libxcb-xfixes0 libxdmcp6 libxfont2 libxi6
+#35 2.436   libxkbfile1 libxml2 libxmu6 libxpm4 libxrender1 libxshmfence1 libxt6t64
+#35 2.438   libxxf86vm1 libz3-4 mesa-libgallium x11-common x11-xkb-utils
+#35 2.438   xfonts-encodings xfonts-utils xkb-data xserver-common
+#35 2.441 Suggested packages:
+#35 2.441   alsa-utils libasound2-plugins cups-common low-memory-monitor gnutls-bin
+#35 2.441   krb5-doc krb5-user pciutils lm-sensors
+#35 2.441 Recommended packages:
+#35 2.441   fonts-ipafont-mincho fonts-liberation-sans-narrow fonts-tlwg-loma
+#35 2.441   alsa-ucm-conf alsa-topology-conf at-spi2-core dbus libglib2.0-data
+#35 2.441   shared-mime-info xdg-user-dirs krb5-locales mesa-vulkan-drivers | vulkan-icd
+#35 2.441   xfonts-base xauth
+#35 2.774 The following NEW packages will be installed:
+#35 2.775   at-spi2-common fontconfig fontconfig-config fonts-freefont-ttf
+#35 2.775   fonts-ipafont-gothic fonts-liberation fonts-noto-color-emoji
+#35 2.775   fonts-tlwg-loma-otf fonts-unifont fonts-wqy-zenhei libasound2-data
+#35 2.775   libasound2t64 libatk-bridge2.0-0t64 libatk1.0-0t64 libatspi2.0-0t64
+#35 2.775   libavahi-client3 libavahi-common-data libavahi-common3 libbrotli1 libcairo2
+#35 2.775   libcom-err2 libcups2t64 libdatrie1 libdbus-1-3 libdrm-amdgpu1 libdrm-common
+#35 2.775   libdrm-intel1 libdrm2 libedit2 libelf1t64 libexpat1 libfontconfig1
+#35 2.775   libfontenc1 libfreetype6 libfribidi0 libgbm1 libgl1 libgl1-mesa-dri
+#35 2.775   libglib2.0-0t64 libglvnd0 libglx-mesa0 libglx0 libgnutls30t64 libgraphite2-3
+#35 2.776   libgssapi-krb5-2 libharfbuzz0b libice6 libidn2-0 libk5crypto3 libkeyutils1
+#35 2.776   libkrb5-3 libkrb5support0 libllvm19 libnspr4 libnss3 libp11-kit0
+#35 2.777   libpango-1.0-0 libpciaccess0 libpixman-1-0 libpng16-16t64 libsensors-config
+#35 2.777   libsensors5 libsm6 libtasn1-6 libthai-data libthai0 libunistring5 libunwind8
+#35 2.777   libvulkan1 libwayland-server0 libx11-6 libx11-data libx11-xcb1 libxau6
+#35 2.777   libxaw7 libxcb-dri3-0 libxcb-glx0 libxcb-present0 libxcb-randr0
+#35 2.777   libxcb-render0 libxcb-shm0 libxcb-sync1 libxcb-xfixes0 libxcb1
+#35 2.777   libxcomposite1 libxdamage1 libxdmcp6 libxext6 libxfixes3 libxfont2 libxi6
+#35 2.777   libxkbcommon0 libxkbfile1 libxml2 libxmu6 libxpm4 libxrandr2 libxrender1
+#35 2.778   libxshmfence1 libxt6t64 libxxf86vm1 libz3-4 mesa-libgallium x11-common
+#35 2.778   x11-xkb-utils xfonts-encodings xfonts-scalable xfonts-utils xkb-data
+#35 2.778   xserver-common xvfb
+#35 2.998 0 upgraded, 111 newly installed, 0 to remove and 0 not upgraded.
+#35 2.998 Need to get 99.5 MB of archives.
+#35 2.998 After this operation, 362 MB of additional disk space will be used.
+#35 2.998 Get:1 http://deb.debian.org/debian trixie/main amd64 fonts-ipafont-gothic all 00303-23 [3515 kB]
+#35 4.655 Get:2 http://deb.debian.org/debian trixie/main amd64 libexpat1 amd64 2.9.0-1~deb13u1 [126 kB]
+#35 4.684 Get:3 http://deb.debian.org/debian trixie/main amd64 at-spi2-common all 2.56.2-1+deb13u2 [171 kB]
+#35 4.732 Get:4 http://deb.debian.org/debian trixie/main amd64 libbrotli1 amd64 1.1.0-2+deb13u1 [304 kB]
+#35 4.858 Get:5 http://deb.debian.org/debian trixie/main amd64 libpng16-16t64 amd64 1.6.48-1+deb13u6 [283 kB]
+#35 5.047 Get:6 http://deb.debian.org/debian trixie/main amd64 libfreetype6 amd64 2.13.3+dfsg-1+deb13u2 [452 kB]
+#35 5.273 Get:7 http://deb.debian.org/debian trixie/main amd64 fonts-liberation all 1:2.1.5-3 [1475 kB]
+#35 6.146 Get:8 http://deb.debian.org/debian trixie/main amd64 fonts-freefont-ttf all 20211204+svn4273-2 [5318 kB]
+#35 19.91 Get:9 http://deb.debian.org/debian trixie/main amd64 fontconfig-config amd64 2.15.0-2.3 [318 kB]
+#35 20.67 Get:10 http://deb.debian.org/debian trixie/main amd64 libfontconfig1 amd64 2.15.0-2.3 [392 kB]
+#35 21.57 Get:11 http://deb.debian.org/debian trixie/main amd64 fontconfig amd64 2.15.0-2.3 [463 kB]
+#35 22.69 Get:12 http://deb.debian.org/debian trixie/main amd64 fonts-noto-color-emoji all 2.051-0+deb13u1 [10.1 MB]
+#35 43.08 Get:13 http://deb.debian.org/debian trixie/main amd64 fonts-tlwg-loma-otf all 1:0.7.3-1 [147 kB]
+#35 43.36 Get:14 http://deb.debian.org/debian trixie/main amd64 fonts-unifont all 1:15.1.01-1 [2211 kB]
+#35 48.12 Get:15 http://deb.debian.org/debian trixie/main amd64 fonts-wqy-zenhei all 0.9.45-8 [7479 kB]
+#35 63.65 Get:16 http://deb.debian.org/debian trixie/main amd64 libasound2-data all 1.2.14-1+deb13u1 [21.2 kB]
+#35 63.70 Get:17 http://deb.debian.org/debian trixie/main amd64 libasound2t64 amd64 1.2.14-1+deb13u1 [381 kB]
+#35 64.14 Get:18 http://deb.debian.org/debian trixie/main amd64 libglib2.0-0t64 amd64 2.84.4-3~deb13u5 [1521 kB]
+#35 65.84 Get:19 http://deb.debian.org/debian trixie/main amd64 libatk1.0-0t64 amd64 2.56.2-1+deb13u2 [52.0 kB]
+#35 65.87 Get:20 http://deb.debian.org/debian-security trixie-security/main amd64 libdbus-1-3 amd64 1.16.6-0+deb13u1 [181 kB]
+#35 66.05 Get:21 http://deb.debian.org/debian trixie/main amd64 libxau6 amd64 1:1.0.11-1 [20.4 kB]
+#35 66.09 Get:22 http://deb.debian.org/debian trixie/main amd64 libxdmcp6 amd64 1:1.1.5-1 [27.8 kB]
+#35 66.10 Get:23 http://deb.debian.org/debian trixie/main amd64 libxcb1 amd64 1.17.0-2+b1 [144 kB]
+#35 66.30 Get:24 http://deb.debian.org/debian trixie/main amd64 libx11-data all 2:1.8.12-1 [343 kB]
+#35 66.65 Get:25 http://deb.debian.org/debian trixie/main amd64 libx11-6 amd64 2:1.8.12-1 [815 kB]
+#35 67.35 Get:26 http://deb.debian.org/debian trixie/main amd64 libxext6 amd64 2:1.3.4-1+b3 [50.4 kB]
+#35 67.38 Get:27 http://deb.debian.org/debian trixie/main amd64 libxi6 amd64 2:1.8.2-1 [78.9 kB]
+#35 67.45 Get:28 http://deb.debian.org/debian trixie/main amd64 libatspi2.0-0t64 amd64 2.56.2-1+deb13u2 [81.1 kB]
+#35 67.55 Get:29 http://deb.debian.org/debian trixie/main amd64 libatk-bridge2.0-0t64 amd64 2.56.2-1+deb13u2 [68.5 kB]
+#35 67.57 Get:30 http://deb.debian.org/debian trixie/main amd64 libavahi-common-data amd64 0.8-16 [112 kB]
+#35 67.68 Get:31 http://deb.debian.org/debian trixie/main amd64 libavahi-common3 amd64 0.8-16 [44.2 kB]
+#35 67.75 Get:32 http://deb.debian.org/debian trixie/main amd64 libavahi-client3 amd64 0.8-16 [48.4 kB]
+#35 67.88 Get:33 http://deb.debian.org/debian trixie/main amd64 libpixman-1-0 amd64 0.44.0-3 [248 kB]
+#35 68.06 Get:34 http://deb.debian.org/debian trixie/main amd64 libxcb-render0 amd64 1.17.0-2+b1 [115 kB]
+#35 68.15 Get:35 http://deb.debian.org/debian trixie/main amd64 libxcb-shm0 amd64 1.17.0-2+b1 [105 kB]
+#35 68.23 Get:36 http://deb.debian.org/debian trixie/main amd64 libxrender1 amd64 1:0.9.12-1 [27.9 kB]
+#35 68.25 Get:37 http://deb.debian.org/debian trixie/main amd64 libcairo2 amd64 1.18.4-1+b1 [538 kB]
+#35 68.66 Get:38 http://deb.debian.org/debian trixie/main amd64 libcom-err2 amd64 1.47.2-3+b12 [25.0 kB]
+#35 68.68 Get:39 http://deb.debian.org/debian trixie/main amd64 libunistring5 amd64 1.3-2 [477 kB]
+#35 69.04 Get:40 http://deb.debian.org/debian trixie/main amd64 libidn2-0 amd64 2.3.8-2 [109 kB]
+#35 69.09 Get:41 http://deb.debian.org/debian trixie/main amd64 libp11-kit0 amd64 0.25.5-3 [425 kB]
+#35 69.54 Get:42 http://deb.debian.org/debian trixie/main amd64 libtasn1-6 amd64 4.20.0-2+deb13u1 [50.1 kB]
+#35 69.58 Get:43 http://deb.debian.org/debian trixie/main amd64 libgnutls30t64 amd64 3.8.9-3+deb13u4 [1469 kB]
+#35 70.82 Get:44 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5support0 amd64 1.21.3-5+deb13u2 [34.0 kB]
+#35 70.86 Get:45 http://deb.debian.org/debian-security trixie-security/main amd64 libk5crypto3 amd64 1.21.3-5+deb13u2 [82.0 kB]
+#35 70.95 Get:46 http://deb.debian.org/debian trixie/main amd64 libkeyutils1 amd64 1.6.3-6 [9456 B]
+#35 70.95 Get:47 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5-3 amd64 1.21.3-5+deb13u2 [328 kB]
+#35 71.18 Get:48 http://deb.debian.org/debian-security trixie-security/main amd64 libgssapi-krb5-2 amd64 1.21.3-5+deb13u2 [139 kB]
+#35 71.30 Get:49 http://deb.debian.org/debian trixie/main amd64 libcups2t64 amd64 2.4.10-3+deb13u2 [252 kB]
+#35 71.49 Get:50 http://deb.debian.org/debian trixie/main amd64 libdatrie1 amd64 0.2.13-3+b1 [38.1 kB]
+#35 71.51 Get:51 http://deb.debian.org/debian trixie/main amd64 libdrm-common all 2.4.124-2 [8288 B]
+#35 71.51 Get:52 http://deb.debian.org/debian trixie/main amd64 libdrm2 amd64 2.4.124-2 [39.0 kB]
+#35 71.56 Get:53 http://deb.debian.org/debian trixie/main amd64 libdrm-amdgpu1 amd64 2.4.124-2 [22.6 kB]
+#35 71.57 Get:54 http://deb.debian.org/debian trixie/main amd64 libpciaccess0 amd64 0.17-3+b3 [51.9 kB]
+#35 71.60 Get:55 http://deb.debian.org/debian trixie/main amd64 libdrm-intel1 amd64 2.4.124-2 [64.1 kB]
+#35 71.66 Get:56 http://deb.debian.org/debian trixie/main amd64 libedit2 amd64 3.1-20250104-1 [93.8 kB]
+#35 71.72 Get:57 http://deb.debian.org/debian trixie/main amd64 libelf1t64 amd64 0.192-4 [189 kB]
+#35 71.91 Get:58 http://deb.debian.org/debian trixie/main amd64 libfontenc1 amd64 1:1.1.8-1+b2 [23.3 kB]
+#35 71.94 Get:59 http://deb.debian.org/debian trixie/main amd64 libfribidi0 amd64 1.0.16-1 [26.5 kB]
+#35 72.00 Get:60 http://deb.debian.org/debian trixie/main amd64 libwayland-server0 amd64 1.23.1-3 [34.4 kB]
+#35 72.03 Get:61 http://deb.debian.org/debian trixie/main amd64 libxml2 amd64 2.12.7+dfsg+really2.9.14-2.1+deb13u3 [700 kB]
+#35 72.81 Get:62 http://deb.debian.org/debian trixie/main amd64 libz3-4 amd64 4.13.3-1 [8560 kB]
+#35 85.52 Get:63 http://deb.debian.org/debian trixie/main amd64 libllvm19 amd64 1:19.1.7-3+b1 [26.0 MB]
+#35 97.48 Get:64 http://deb.debian.org/debian trixie/main amd64 libsensors-config all 1:3.6.2-2 [16.2 kB]
+#35 97.48 Get:65 http://deb.debian.org/debian trixie/main amd64 libsensors5 amd64 1:3.6.2-2 [37.5 kB]
+#35 97.48 Get:66 http://deb.debian.org/debian trixie/main amd64 libx11-xcb1 amd64 2:1.8.12-1 [247 kB]
+#35 97.49 Get:67 http://deb.debian.org/debian trixie/main amd64 libxcb-dri3-0 amd64 1.17.0-2+b1 [107 kB]
+#35 97.58 Get:68 http://deb.debian.org/debian trixie/main amd64 libxcb-present0 amd64 1.17.0-2+b1 [106 kB]
+#35 97.60 Get:69 http://deb.debian.org/debian trixie/main amd64 libxcb-randr0 amd64 1.17.0-2+b1 [117 kB]
+#35 97.61 Get:70 http://deb.debian.org/debian trixie/main amd64 libxcb-sync1 amd64 1.17.0-2+b1 [109 kB]
+#35 97.62 Get:71 http://deb.debian.org/debian trixie/main amd64 libxcb-xfixes0 amd64 1.17.0-2+b1 [109 kB]
+#35 97.64 Get:72 http://deb.debian.org/debian trixie/main amd64 libxshmfence1 amd64 1.3.3-1 [10.9 kB]
+#35 97.66 Get:73 http://deb.debian.org/debian trixie/main amd64 mesa-libgallium amd64 25.0.7-2+deb13u1 [9630 kB]
+#35 101.0 Get:74 http://deb.debian.org/debian trixie/main amd64 libgbm1 amd64 25.0.7-2+deb13u1 [44.6 kB]
+#35 101.0 Get:75 http://deb.debian.org/debian trixie/main amd64 libglvnd0 amd64 1.7.0-1+b2 [52.0 kB]
+#35 101.2 Get:76 http://deb.debian.org/debian trixie/main amd64 libxcb-glx0 amd64 1.17.0-2+b1 [122 kB]
+#35 101.2 Get:77 http://deb.debian.org/debian trixie/main amd64 libxxf86vm1 amd64 1:1.1.4-1+b4 [19.3 kB]
+#35 101.2 Get:78 http://deb.debian.org/debian trixie/main amd64 libvulkan1 amd64 1.4.309.0-1 [130 kB]
+#35 101.4 Get:79 http://deb.debian.org/debian trixie/main amd64 libgl1-mesa-dri amd64 25.0.7-2+deb13u1 [46.2 kB]
+#35 101.4 Get:80 http://deb.debian.org/debian trixie/main amd64 libglx-mesa0 amd64 25.0.7-2+deb13u1 [143 kB]
+#35 101.4 Get:81 http://deb.debian.org/debian trixie/main amd64 libglx0 amd64 1.7.0-1+b2 [34.9 kB]
+#35 101.5 Get:82 http://deb.debian.org/debian trixie/main amd64 libgl1 amd64 1.7.0-1+b2 [89.5 kB]
+#35 101.5 Get:83 http://deb.debian.org/debian trixie/main amd64 libgraphite2-3 amd64 1.3.14-2+deb13u1 [75.2 kB]
+#35 101.6 Get:84 http://deb.debian.org/debian trixie/main amd64 libharfbuzz0b amd64 10.2.0-1+deb13u1 [479 kB]
+#35 101.8 Get:85 http://deb.debian.org/debian trixie/main amd64 x11-common all 1:7.7+24+deb13u1 [217 kB]
+#35 101.8 Get:86 http://deb.debian.org/debian trixie/main amd64 libice6 amd64 2:1.1.1-1 [65.4 kB]
+#35 101.9 Get:87 http://deb.debian.org/debian trixie/main amd64 libnspr4 amd64 2:4.36-1 [110 kB]
+#35 101.9 Get:88 http://deb.debian.org/debian trixie/main amd64 libnss3 amd64 2:3.110-1+deb13u5 [1393 kB]
+#35 102.5 Get:89 http://deb.debian.org/debian trixie/main amd64 libthai-data all 0.1.29-2 [168 kB]
+#35 102.6 Get:90 http://deb.debian.org/debian trixie/main amd64 libthai0 amd64 0.1.29-2+b1 [49.4 kB]
+#35 102.6 Get:91 http://deb.debian.org/debian trixie/main amd64 libpango-1.0-0 amd64 1.56.3-1 [226 kB]
+#35 102.7 Get:92 http://deb.debian.org/debian trixie/main amd64 libsm6 amd64 2:1.2.6-1 [37.3 kB]
+#35 102.7 Get:93 http://deb.debian.org/debian trixie/main amd64 libunwind8 amd64 1.8.1-0.1 [56.3 kB]
+#35 102.7 Get:94 http://deb.debian.org/debian trixie/main amd64 libxt6t64 amd64 1:1.2.1-1.2+b2 [188 kB]
+#35 102.8 Get:95 http://deb.debian.org/debian trixie/main amd64 libxmu6 amd64 2:1.1.3-3+b4 [59.0 kB]
+#35 102.8 Get:96 http://deb.debian.org/debian trixie/main amd64 libxpm4 amd64 1:3.5.17-1+deb13u1 [55.9 kB]
+#35 102.9 Get:97 http://deb.debian.org/debian trixie/main amd64 libxaw7 amd64 2:1.0.16-1 [212 kB]
+#35 103.0 Get:98 http://deb.debian.org/debian trixie/main amd64 libxcomposite1 amd64 1:0.4.6-1 [16.3 kB]
+#35 103.0 Get:99 http://deb.debian.org/debian trixie/main amd64 libxdamage1 amd64 1:1.1.6-1+b2 [15.5 kB]
+#35 103.0 Get:100 http://deb.debian.org/debian trixie/main amd64 libxfixes3 amd64 1:6.0.0-2+b4 [20.2 kB]
+#35 103.0 Get:101 http://deb.debian.org/debian trixie/main amd64 libxfont2 amd64 1:2.0.6-1+deb13u1 [133 kB]
+#35 103.1 Get:102 http://deb.debian.org/debian trixie/main amd64 xkb-data all 2.42-1 [790 kB]
+#35 103.5 Get:103 http://deb.debian.org/debian trixie/main amd64 libxkbcommon0 amd64 1.7.0-2 [113 kB]
+#35 103.6 Get:104 http://deb.debian.org/debian trixie/main amd64 libxkbfile1 amd64 1:1.1.0-1+b4 [76.5 kB]
+#35 103.6 Get:105 http://deb.debian.org/debian trixie/main amd64 libxrandr2 amd64 2:1.5.4-1+b3 [36.3 kB]
+#35 103.7 Get:106 http://deb.debian.org/debian trixie/main amd64 x11-xkb-utils amd64 7.7+9 [159 kB]
+#35 103.8 Get:107 http://deb.debian.org/debian trixie/main amd64 xfonts-encodings all 1:1.0.4-2.2 [577 kB]
+#35 104.2 Get:108 http://deb.debian.org/debian trixie/main amd64 xfonts-utils amd64 1:7.7+7 [93.3 kB]
+#35 104.3 Get:109 http://deb.debian.org/debian trixie/main amd64 xfonts-scalable all 1:1.0.3-1.3 [306 kB]
+#35 104.6 Get:110 http://deb.debian.org/debian trixie/main amd64 xserver-common all 2:21.1.16-1.3+deb13u4 [2410 kB]
+#35 108.4 Get:111 http://deb.debian.org/debian trixie/main amd64 xvfb amd64 2:21.1.16-1.3+deb13u4 [3199 kB]
+#35 116.4 debconf: unable to initialize frontend: Dialog
+#35 116.4 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#35 116.4 debconf: falling back to frontend: Readline
+#35 116.4 debconf: unable to initialize frontend: Readline
+#35 116.4 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 111.)
+#35 116.4 debconf: falling back to frontend: Teletype
+#35 116.4 debconf: unable to initialize frontend: Teletype
+#35 116.4 debconf: (This frontend requires a controlling tty.)
+#35 116.4 debconf: falling back to frontend: Noninteractive
+#35 118.8 Preconfiguring packages ...
+#35 118.9 Fetched 99.5 MB in 1min 53s (877 kB/s)
+#35 118.9 Selecting previously unselected package fonts-ipafont-gothic.
+#35 118.9 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 5660 files and directories currently installed.)
+#35 118.9 Preparing to unpack .../000-fonts-ipafont-gothic_00303-23_all.deb ...
+#35 118.9 Unpacking fonts-ipafont-gothic (00303-23) ...
+#35 119.1 Selecting previously unselected package libexpat1:amd64.
+#35 119.1 Preparing to unpack .../001-libexpat1_2.9.0-1~deb13u1_amd64.deb ...
+#35 119.1 Unpacking libexpat1:amd64 (2.9.0-1~deb13u1) ...
+#35 119.2 Selecting previously unselected package at-spi2-common.
+#35 119.2 Preparing to unpack .../002-at-spi2-common_2.56.2-1+deb13u2_all.deb ...
+#35 119.2 Unpacking at-spi2-common (2.56.2-1+deb13u2) ...
+#35 119.2 Selecting previously unselected package libbrotli1:amd64.
+#35 119.2 Preparing to unpack .../003-libbrotli1_1.1.0-2+deb13u1_amd64.deb ...
+#35 119.2 Unpacking libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+#35 119.3 Selecting previously unselected package libpng16-16t64:amd64.
+#35 119.3 Preparing to unpack .../004-libpng16-16t64_1.6.48-1+deb13u6_amd64.deb ...
+#35 119.3 Unpacking libpng16-16t64:amd64 (1.6.48-1+deb13u6) ...
+#35 119.4 Selecting previously unselected package libfreetype6:amd64.
+#35 119.4 Preparing to unpack .../005-libfreetype6_2.13.3+dfsg-1+deb13u2_amd64.deb ...
+#35 119.4 Unpacking libfreetype6:amd64 (2.13.3+dfsg-1+deb13u2) ...
+#35 119.5 Selecting previously unselected package fonts-liberation.
+#35 119.5 Preparing to unpack .../006-fonts-liberation_1%3a2.1.5-3_all.deb ...
+#35 119.5 Unpacking fonts-liberation (1:2.1.5-3) ...
+#35 119.6 Selecting previously unselected package fonts-freefont-ttf.
+#35 119.6 Preparing to unpack .../007-fonts-freefont-ttf_20211204+svn4273-2_all.deb ...
+#35 119.6 Unpacking fonts-freefont-ttf (20211204+svn4273-2) ...
+#35 119.8 Selecting previously unselected package fontconfig-config.
+#35 119.8 Preparing to unpack .../008-fontconfig-config_2.15.0-2.3_amd64.deb ...
+#35 119.8 Unpacking fontconfig-config (2.15.0-2.3) ...
+#35 119.9 Selecting previously unselected package libfontconfig1:amd64.
+#35 119.9 Preparing to unpack .../009-libfontconfig1_2.15.0-2.3_amd64.deb ...
+#35 120.0 Unpacking libfontconfig1:amd64 (2.15.0-2.3) ...
+#35 120.1 Selecting previously unselected package fontconfig.
+#35 120.1 Preparing to unpack .../010-fontconfig_2.15.0-2.3_amd64.deb ...
+#35 120.1 Unpacking fontconfig (2.15.0-2.3) ...
+#35 120.1 Selecting previously unselected package fonts-noto-color-emoji.
+#35 120.1 Preparing to unpack .../011-fonts-noto-color-emoji_2.051-0+deb13u1_all.deb ...
+#35 120.2 Unpacking fonts-noto-color-emoji (2.051-0+deb13u1) ...
+#35 120.5 Selecting previously unselected package fonts-tlwg-loma-otf.
+#35 120.5 Preparing to unpack .../012-fonts-tlwg-loma-otf_1%3a0.7.3-1_all.deb ...
+#35 120.5 Unpacking fonts-tlwg-loma-otf (1:0.7.3-1) ...
+#35 120.5 Selecting previously unselected package fonts-unifont.
+#35 120.5 Preparing to unpack .../013-fonts-unifont_1%3a15.1.01-1_all.deb ...
+#35 120.5 Unpacking fonts-unifont (1:15.1.01-1) ...
+#35 120.7 Selecting previously unselected package fonts-wqy-zenhei.
+#35 120.7 Preparing to unpack .../014-fonts-wqy-zenhei_0.9.45-8_all.deb ...
+#35 120.7 Unpacking fonts-wqy-zenhei (0.9.45-8) ...
+#35 121.0 Selecting previously unselected package libasound2-data.
+#35 121.0 Preparing to unpack .../015-libasound2-data_1.2.14-1+deb13u1_all.deb ...
+#35 121.0 Unpacking libasound2-data (1.2.14-1+deb13u1) ...
+#35 121.1 Selecting previously unselected package libasound2t64:amd64.
+#35 121.1 Preparing to unpack .../016-libasound2t64_1.2.14-1+deb13u1_amd64.deb ...
+#35 121.1 Unpacking libasound2t64:amd64 (1.2.14-1+deb13u1) ...
+#35 121.2 Selecting previously unselected package libglib2.0-0t64:amd64.
+#35 121.2 Preparing to unpack .../017-libglib2.0-0t64_2.84.4-3~deb13u5_amd64.deb ...
+#35 121.2 Unpacking libglib2.0-0t64:amd64 (2.84.4-3~deb13u5) ...
+#35 121.3 Selecting previously unselected package libatk1.0-0t64:amd64.
+#35 121.3 Preparing to unpack .../018-libatk1.0-0t64_2.56.2-1+deb13u2_amd64.deb ...
+#35 121.3 Unpacking libatk1.0-0t64:amd64 (2.56.2-1+deb13u2) ...
+#35 121.4 Selecting previously unselected package libdbus-1-3:amd64.
+#35 121.4 Preparing to unpack .../019-libdbus-1-3_1.16.6-0+deb13u1_amd64.deb ...
+#35 121.4 Unpacking libdbus-1-3:amd64 (1.16.6-0+deb13u1) ...
+#35 121.4 Selecting previously unselected package libxau6:amd64.
+#35 121.4 Preparing to unpack .../020-libxau6_1%3a1.0.11-1_amd64.deb ...
+#35 121.4 Unpacking libxau6:amd64 (1:1.0.11-1) ...
+#35 121.5 Selecting previously unselected package libxdmcp6:amd64.
+#35 121.5 Preparing to unpack .../021-libxdmcp6_1%3a1.1.5-1_amd64.deb ...
+#35 121.5 Unpacking libxdmcp6:amd64 (1:1.1.5-1) ...
+#35 121.5 Selecting previously unselected package libxcb1:amd64.
+#35 121.5 Preparing to unpack .../022-libxcb1_1.17.0-2+b1_amd64.deb ...
+#35 121.5 Unpacking libxcb1:amd64 (1.17.0-2+b1) ...
+#35 121.6 Selecting previously unselected package libx11-data.
+#35 121.6 Preparing to unpack .../023-libx11-data_2%3a1.8.12-1_all.deb ...
+#35 121.6 Unpacking libx11-data (2:1.8.12-1) ...
+#35 121.8 Selecting previously unselected package libx11-6:amd64.
+#35 121.8 Preparing to unpack .../024-libx11-6_2%3a1.8.12-1_amd64.deb ...
+#35 121.8 Unpacking libx11-6:amd64 (2:1.8.12-1) ...
+#35 121.9 Selecting previously unselected package libxext6:amd64.
+#35 121.9 Preparing to unpack .../025-libxext6_2%3a1.3.4-1+b3_amd64.deb ...
+#35 121.9 Unpacking libxext6:amd64 (2:1.3.4-1+b3) ...
+#35 122.0 Selecting previously unselected package libxi6:amd64.
+#35 122.0 Preparing to unpack .../026-libxi6_2%3a1.8.2-1_amd64.deb ...
+#35 122.0 Unpacking libxi6:amd64 (2:1.8.2-1) ...
+#35 122.1 Selecting previously unselected package libatspi2.0-0t64:amd64.
+#35 122.1 Preparing to unpack .../027-libatspi2.0-0t64_2.56.2-1+deb13u2_amd64.deb ...
+#35 122.1 Unpacking libatspi2.0-0t64:amd64 (2.56.2-1+deb13u2) ...
+#35 122.1 Selecting previously unselected package libatk-bridge2.0-0t64:amd64.
+#35 122.1 Preparing to unpack .../028-libatk-bridge2.0-0t64_2.56.2-1+deb13u2_amd64.deb ...
+#35 122.1 Unpacking libatk-bridge2.0-0t64:amd64 (2.56.2-1+deb13u2) ...
+#35 122.2 Selecting previously unselected package libavahi-common-data:amd64.
+#35 122.2 Preparing to unpack .../029-libavahi-common-data_0.8-16_amd64.deb ...
+#35 122.2 Unpacking libavahi-common-data:amd64 (0.8-16) ...
+#35 122.2 Selecting previously unselected package libavahi-common3:amd64.
+#35 122.2 Preparing to unpack .../030-libavahi-common3_0.8-16_amd64.deb ...
+#35 122.2 Unpacking libavahi-common3:amd64 (0.8-16) ...
+#35 122.3 Selecting previously unselected package libavahi-client3:amd64.
+#35 122.3 Preparing to unpack .../031-libavahi-client3_0.8-16_amd64.deb ...
+#35 122.3 Unpacking libavahi-client3:amd64 (0.8-16) ...
+#35 122.4 Selecting previously unselected package libpixman-1-0:amd64.
+#35 122.4 Preparing to unpack .../032-libpixman-1-0_0.44.0-3_amd64.deb ...
+#35 122.4 Unpacking libpixman-1-0:amd64 (0.44.0-3) ...
+#35 122.4 Selecting previously unselected package libxcb-render0:amd64.
+#35 122.4 Preparing to unpack .../033-libxcb-render0_1.17.0-2+b1_amd64.deb ...
+#35 122.4 Unpacking libxcb-render0:amd64 (1.17.0-2+b1) ...
+#35 122.5 Selecting previously unselected package libxcb-shm0:amd64.
+#35 122.5 Preparing to unpack .../034-libxcb-shm0_1.17.0-2+b1_amd64.deb ...
+#35 122.5 Unpacking libxcb-shm0:amd64 (1.17.0-2+b1) ...
+#35 122.6 Selecting previously unselected package libxrender1:amd64.
+#35 122.6 Preparing to unpack .../035-libxrender1_1%3a0.9.12-1_amd64.deb ...
+#35 122.6 Unpacking libxrender1:amd64 (1:0.9.12-1) ...
+#35 122.6 Selecting previously unselected package libcairo2:amd64.
+#35 122.6 Preparing to unpack .../036-libcairo2_1.18.4-1+b1_amd64.deb ...
+#35 122.7 Unpacking libcairo2:amd64 (1.18.4-1+b1) ...
+#35 122.7 Selecting previously unselected package libcom-err2:amd64.
+#35 122.7 Preparing to unpack .../037-libcom-err2_1.47.2-3+b12_amd64.deb ...
+#35 122.7 Unpacking libcom-err2:amd64 (1.47.2-3+b12) ...
+#35 122.8 Selecting previously unselected package libunistring5:amd64.
+#35 122.8 Preparing to unpack .../038-libunistring5_1.3-2_amd64.deb ...
+#35 122.8 Unpacking libunistring5:amd64 (1.3-2) ...
+#35 122.9 Selecting previously unselected package libidn2-0:amd64.
+#35 122.9 Preparing to unpack .../039-libidn2-0_2.3.8-2_amd64.deb ...
+#35 122.9 Unpacking libidn2-0:amd64 (2.3.8-2) ...
+#35 123.0 Selecting previously unselected package libp11-kit0:amd64.
+#35 123.0 Preparing to unpack .../040-libp11-kit0_0.25.5-3_amd64.deb ...
+#35 123.0 Unpacking libp11-kit0:amd64 (0.25.5-3) ...
+#35 123.1 Selecting previously unselected package libtasn1-6:amd64.
+#35 123.1 Preparing to unpack .../041-libtasn1-6_4.20.0-2+deb13u1_amd64.deb ...
+#35 123.1 Unpacking libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+#35 123.1 Selecting previously unselected package libgnutls30t64:amd64.
+#35 123.1 Preparing to unpack .../042-libgnutls30t64_3.8.9-3+deb13u4_amd64.deb ...
+#35 123.1 Unpacking libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+#35 123.2 Selecting previously unselected package libkrb5support0:amd64.
+#35 123.2 Preparing to unpack .../043-libkrb5support0_1.21.3-5+deb13u2_amd64.deb ...
+#35 123.2 Unpacking libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+#35 123.3 Selecting previously unselected package libk5crypto3:amd64.
+#35 123.3 Preparing to unpack .../044-libk5crypto3_1.21.3-5+deb13u2_amd64.deb ...
+#35 123.3 Unpacking libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+#35 123.3 Selecting previously unselected package libkeyutils1:amd64.
+#35 123.3 Preparing to unpack .../045-libkeyutils1_1.6.3-6_amd64.deb ...
+#35 123.3 Unpacking libkeyutils1:amd64 (1.6.3-6) ...
+#35 123.4 Selecting previously unselected package libkrb5-3:amd64.
+#35 123.4 Preparing to unpack .../046-libkrb5-3_1.21.3-5+deb13u2_amd64.deb ...
+#35 123.4 Unpacking libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+#35 123.5 Selecting previously unselected package libgssapi-krb5-2:amd64.
+#35 123.5 Preparing to unpack .../047-libgssapi-krb5-2_1.21.3-5+deb13u2_amd64.deb ...
+#35 123.5 Unpacking libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+#35 123.6 Selecting previously unselected package libcups2t64:amd64.
+#35 123.6 Preparing to unpack .../048-libcups2t64_2.4.10-3+deb13u2_amd64.deb ...
+#35 123.6 Unpacking libcups2t64:amd64 (2.4.10-3+deb13u2) ...
+#35 123.7 Selecting previously unselected package libdatrie1:amd64.
+#35 123.7 Preparing to unpack .../049-libdatrie1_0.2.13-3+b1_amd64.deb ...
+#35 123.7 Unpacking libdatrie1:amd64 (0.2.13-3+b1) ...
+#35 123.8 Selecting previously unselected package libdrm-common.
+#35 123.8 Preparing to unpack .../050-libdrm-common_2.4.124-2_all.deb ...
+#35 123.8 Unpacking libdrm-common (2.4.124-2) ...
+#35 123.9 Selecting previously unselected package libdrm2:amd64.
+#35 123.9 Preparing to unpack .../051-libdrm2_2.4.124-2_amd64.deb ...
+#35 123.9 Unpacking libdrm2:amd64 (2.4.124-2) ...
+#35 124.0 Selecting previously unselected package libdrm-amdgpu1:amd64.
+#35 124.0 Preparing to unpack .../052-libdrm-amdgpu1_2.4.124-2_amd64.deb ...
+#35 124.0 Unpacking libdrm-amdgpu1:amd64 (2.4.124-2) ...
+#35 124.1 Selecting previously unselected package libpciaccess0:amd64.
+#35 124.1 Preparing to unpack .../053-libpciaccess0_0.17-3+b3_amd64.deb ...
+#35 124.1 Unpacking libpciaccess0:amd64 (0.17-3+b3) ...
+#35 124.1 Selecting previously unselected package libdrm-intel1:amd64.
+#35 124.1 Preparing to unpack .../054-libdrm-intel1_2.4.124-2_amd64.deb ...
+#35 124.1 Unpacking libdrm-intel1:amd64 (2.4.124-2) ...
+#35 124.2 Selecting previously unselected package libedit2:amd64.
+#35 124.2 Preparing to unpack .../055-libedit2_3.1-20250104-1_amd64.deb ...
+#35 124.2 Unpacking libedit2:amd64 (3.1-20250104-1) ...
+#35 124.3 Selecting previously unselected package libelf1t64:amd64.
+#35 124.3 Preparing to unpack .../056-libelf1t64_0.192-4_amd64.deb ...
+#35 124.3 Unpacking libelf1t64:amd64 (0.192-4) ...
+#35 124.3 Selecting previously unselected package libfontenc1:amd64.
+#35 124.4 Preparing to unpack .../057-libfontenc1_1%3a1.1.8-1+b2_amd64.deb ...
+#35 124.4 Unpacking libfontenc1:amd64 (1:1.1.8-1+b2) ...
+#35 124.4 Selecting previously unselected package libfribidi0:amd64.
+#35 124.4 Preparing to unpack .../058-libfribidi0_1.0.16-1_amd64.deb ...
+#35 124.4 Unpacking libfribidi0:amd64 (1.0.16-1) ...
+#35 124.5 Selecting previously unselected package libwayland-server0:amd64.
+#35 124.5 Preparing to unpack .../059-libwayland-server0_1.23.1-3_amd64.deb ...
+#35 124.5 Unpacking libwayland-server0:amd64 (1.23.1-3) ...
+#35 124.6 Selecting previously unselected package libxml2:amd64.
+#35 124.6 Preparing to unpack .../060-libxml2_2.12.7+dfsg+really2.9.14-2.1+deb13u3_amd64.deb ...
+#35 124.6 Unpacking libxml2:amd64 (2.12.7+dfsg+really2.9.14-2.1+deb13u3) ...
+#35 124.7 Selecting previously unselected package libz3-4:amd64.
+#35 124.7 Preparing to unpack .../061-libz3-4_4.13.3-1_amd64.deb ...
+#35 124.7 Unpacking libz3-4:amd64 (4.13.3-1) ...
+#35 125.1 Selecting previously unselected package libllvm19:amd64.
+#35 125.1 Preparing to unpack .../062-libllvm19_1%3a19.1.7-3+b1_amd64.deb ...
+#35 125.1 Unpacking libllvm19:amd64 (1:19.1.7-3+b1) ...
+#35 125.8 Selecting previously unselected package libsensors-config.
+#35 125.8 Preparing to unpack .../063-libsensors-config_1%3a3.6.2-2_all.deb ...
+#35 125.8 Unpacking libsensors-config (1:3.6.2-2) ...
+#35 125.9 Selecting previously unselected package libsensors5:amd64.
+#35 125.9 Preparing to unpack .../064-libsensors5_1%3a3.6.2-2_amd64.deb ...
+#35 125.9 Unpacking libsensors5:amd64 (1:3.6.2-2) ...
+#35 125.9 Selecting previously unselected package libx11-xcb1:amd64.
+#35 125.9 Preparing to unpack .../065-libx11-xcb1_2%3a1.8.12-1_amd64.deb ...
+#35 125.9 Unpacking libx11-xcb1:amd64 (2:1.8.12-1) ...
+#35 126.0 Selecting previously unselected package libxcb-dri3-0:amd64.
+#35 126.0 Preparing to unpack .../066-libxcb-dri3-0_1.17.0-2+b1_amd64.deb ...
+#35 126.0 Unpacking libxcb-dri3-0:amd64 (1.17.0-2+b1) ...
+#35 126.0 Selecting previously unselected package libxcb-present0:amd64.
+#35 126.0 Preparing to unpack .../067-libxcb-present0_1.17.0-2+b1_amd64.deb ...
+#35 126.0 Unpacking libxcb-present0:amd64 (1.17.0-2+b1) ...
+#35 126.1 Selecting previously unselected package libxcb-randr0:amd64.
+#35 126.1 Preparing to unpack .../068-libxcb-randr0_1.17.0-2+b1_amd64.deb ...
+#35 126.1 Unpacking libxcb-randr0:amd64 (1.17.0-2+b1) ...
+#35 126.1 Selecting previously unselected package libxcb-sync1:amd64.
+#35 126.1 Preparing to unpack .../069-libxcb-sync1_1.17.0-2+b1_amd64.deb ...
+#35 126.1 Unpacking libxcb-sync1:amd64 (1.17.0-2+b1) ...
+#35 126.2 Selecting previously unselected package libxcb-xfixes0:amd64.
+#35 126.2 Preparing to unpack .../070-libxcb-xfixes0_1.17.0-2+b1_amd64.deb ...
+#35 126.2 Unpacking libxcb-xfixes0:amd64 (1.17.0-2+b1) ...
+#35 126.2 Selecting previously unselected package libxshmfence1:amd64.
+#35 126.2 Preparing to unpack .../071-libxshmfence1_1.3.3-1_amd64.deb ...
+#35 126.2 Unpacking libxshmfence1:amd64 (1.3.3-1) ...
+#35 126.3 Selecting previously unselected package mesa-libgallium:amd64.
+#35 126.3 Preparing to unpack .../072-mesa-libgallium_25.0.7-2+deb13u1_amd64.deb ...
+#35 126.3 Unpacking mesa-libgallium:amd64 (25.0.7-2+deb13u1) ...
+#35 126.7 Selecting previously unselected package libgbm1:amd64.
+#35 126.7 Preparing to unpack .../073-libgbm1_25.0.7-2+deb13u1_amd64.deb ...
+#35 126.7 Unpacking libgbm1:amd64 (25.0.7-2+deb13u1) ...
+#35 126.7 Selecting previously unselected package libglvnd0:amd64.
+#35 126.7 Preparing to unpack .../074-libglvnd0_1.7.0-1+b2_amd64.deb ...
+#35 126.7 Unpacking libglvnd0:amd64 (1.7.0-1+b2) ...
+#35 126.8 Selecting previously unselected package libxcb-glx0:amd64.
+#35 126.8 Preparing to unpack .../075-libxcb-glx0_1.17.0-2+b1_amd64.deb ...
+#35 126.8 Unpacking libxcb-glx0:amd64 (1.17.0-2+b1) ...
+#35 126.8 Selecting previously unselected package libxxf86vm1:amd64.
+#35 126.8 Preparing to unpack .../076-libxxf86vm1_1%3a1.1.4-1+b4_amd64.deb ...
+#35 126.8 Unpacking libxxf86vm1:amd64 (1:1.1.4-1+b4) ...
+#35 126.9 Selecting previously unselected package libvulkan1:amd64.
+#35 126.9 Preparing to unpack .../077-libvulkan1_1.4.309.0-1_amd64.deb ...
+#35 126.9 Unpacking libvulkan1:amd64 (1.4.309.0-1) ...
+#35 126.9 Selecting previously unselected package libgl1-mesa-dri:amd64.
+#35 126.9 Preparing to unpack .../078-libgl1-mesa-dri_25.0.7-2+deb13u1_amd64.deb ...
+#35 126.9 Unpacking libgl1-mesa-dri:amd64 (25.0.7-2+deb13u1) ...
+#35 127.0 Selecting previously unselected package libglx-mesa0:amd64.
+#35 127.0 Preparing to unpack .../079-libglx-mesa0_25.0.7-2+deb13u1_amd64.deb ...
+#35 127.0 Unpacking libglx-mesa0:amd64 (25.0.7-2+deb13u1) ...
+#35 127.0 Selecting previously unselected package libglx0:amd64.
+#35 127.0 Preparing to unpack .../080-libglx0_1.7.0-1+b2_amd64.deb ...
+#35 127.1 Unpacking libglx0:amd64 (1.7.0-1+b2) ...
+#35 127.1 Selecting previously unselected package libgl1:amd64.
+#35 127.1 Preparing to unpack .../081-libgl1_1.7.0-1+b2_amd64.deb ...
+#35 127.1 Unpacking libgl1:amd64 (1.7.0-1+b2) ...
+#35 127.2 Selecting previously unselected package libgraphite2-3:amd64.
+#35 127.2 Preparing to unpack .../082-libgraphite2-3_1.3.14-2+deb13u1_amd64.deb ...
+#35 127.2 Unpacking libgraphite2-3:amd64 (1.3.14-2+deb13u1) ...
+#35 127.2 Selecting previously unselected package libharfbuzz0b:amd64.
+#35 127.2 Preparing to unpack .../083-libharfbuzz0b_10.2.0-1+deb13u1_amd64.deb ...
+#35 127.2 Unpacking libharfbuzz0b:amd64 (10.2.0-1+deb13u1) ...
+#35 127.3 Selecting previously unselected package x11-common.
+#35 127.3 Preparing to unpack .../084-x11-common_1%3a7.7+24+deb13u1_all.deb ...
+#35 127.3 Unpacking x11-common (1:7.7+24+deb13u1) ...
+#35 127.4 Selecting previously unselected package libice6:amd64.
+#35 127.4 Preparing to unpack .../085-libice6_2%3a1.1.1-1_amd64.deb ...
+#35 127.4 Unpacking libice6:amd64 (2:1.1.1-1) ...
+#35 127.5 Selecting previously unselected package libnspr4:amd64.
+#35 127.5 Preparing to unpack .../086-libnspr4_2%3a4.36-1_amd64.deb ...
+#35 127.5 Unpacking libnspr4:amd64 (2:4.36-1) ...
+#35 127.6 Selecting previously unselected package libnss3:amd64.
+#35 127.6 Preparing to unpack .../087-libnss3_2%3a3.110-1+deb13u5_amd64.deb ...
+#35 127.6 Unpacking libnss3:amd64 (2:3.110-1+deb13u5) ...
+#35 127.7 Selecting previously unselected package libthai-data.
+#35 127.7 Preparing to unpack .../088-libthai-data_0.1.29-2_all.deb ...
+#35 127.7 Unpacking libthai-data (0.1.29-2) ...
+#35 127.8 Selecting previously unselected package libthai0:amd64.
+#35 127.8 Preparing to unpack .../089-libthai0_0.1.29-2+b1_amd64.deb ...
+#35 127.8 Unpacking libthai0:amd64 (0.1.29-2+b1) ...
+#35 127.8 Selecting previously unselected package libpango-1.0-0:amd64.
+#35 127.8 Preparing to unpack .../090-libpango-1.0-0_1.56.3-1_amd64.deb ...
+#35 127.8 Unpacking libpango-1.0-0:amd64 (1.56.3-1) ...
+#35 127.9 Selecting previously unselected package libsm6:amd64.
+#35 127.9 Preparing to unpack .../091-libsm6_2%3a1.2.6-1_amd64.deb ...
+#35 127.9 Unpacking libsm6:amd64 (2:1.2.6-1) ...
+#35 128.0 Selecting previously unselected package libunwind8:amd64.
+#35 128.0 Preparing to unpack .../092-libunwind8_1.8.1-0.1_amd64.deb ...
+#35 128.0 Unpacking libunwind8:amd64 (1.8.1-0.1) ...
+#35 128.0 Selecting previously unselected package libxt6t64:amd64.
+#35 128.0 Preparing to unpack .../093-libxt6t64_1%3a1.2.1-1.2+b2_amd64.deb ...
+#35 128.0 Unpacking libxt6t64:amd64 (1:1.2.1-1.2+b2) ...
+#35 128.1 Selecting previously unselected package libxmu6:amd64.
+#35 128.1 Preparing to unpack .../094-libxmu6_2%3a1.1.3-3+b4_amd64.deb ...
+#35 128.1 Unpacking libxmu6:amd64 (2:1.1.3-3+b4) ...
+#35 128.1 Selecting previously unselected package libxpm4:amd64.
+#35 128.1 Preparing to unpack .../095-libxpm4_1%3a3.5.17-1+deb13u1_amd64.deb ...
+#35 128.1 Unpacking libxpm4:amd64 (1:3.5.17-1+deb13u1) ...
+#35 128.2 Selecting previously unselected package libxaw7:amd64.
+#35 128.2 Preparing to unpack .../096-libxaw7_2%3a1.0.16-1_amd64.deb ...
+#35 128.2 Unpacking libxaw7:amd64 (2:1.0.16-1) ...
+#35 128.2 Selecting previously unselected package libxcomposite1:amd64.
+#35 128.2 Preparing to unpack .../097-libxcomposite1_1%3a0.4.6-1_amd64.deb ...
+#35 128.2 Unpacking libxcomposite1:amd64 (1:0.4.6-1) ...
+#35 128.3 Selecting previously unselected package libxdamage1:amd64.
+#35 128.3 Preparing to unpack .../098-libxdamage1_1%3a1.1.6-1+b2_amd64.deb ...
+#35 128.3 Unpacking libxdamage1:amd64 (1:1.1.6-1+b2) ...
+#35 128.3 Selecting previously unselected package libxfixes3:amd64.
+#35 128.3 Preparing to unpack .../099-libxfixes3_1%3a6.0.0-2+b4_amd64.deb ...
+#35 128.3 Unpacking libxfixes3:amd64 (1:6.0.0-2+b4) ...
+#35 128.4 Selecting previously unselected package libxfont2:amd64.
+#35 128.4 Preparing to unpack .../100-libxfont2_1%3a2.0.6-1+deb13u1_amd64.deb ...
+#35 128.4 Unpacking libxfont2:amd64 (1:2.0.6-1+deb13u1) ...
+#35 128.4 Selecting previously unselected package xkb-data.
+#35 128.4 Preparing to unpack .../101-xkb-data_2.42-1_all.deb ...
+#35 128.4 Unpacking xkb-data (2.42-1) ...
+#35 128.5 Selecting previously unselected package libxkbcommon0:amd64.
+#35 128.5 Preparing to unpack .../102-libxkbcommon0_1.7.0-2_amd64.deb ...
+#35 128.6 Unpacking libxkbcommon0:amd64 (1.7.0-2) ...
+#35 128.6 Selecting previously unselected package libxkbfile1:amd64.
+#35 128.6 Preparing to unpack .../103-libxkbfile1_1%3a1.1.0-1+b4_amd64.deb ...
+#35 128.6 Unpacking libxkbfile1:amd64 (1:1.1.0-1+b4) ...
+#35 128.7 Selecting previously unselected package libxrandr2:amd64.
+#35 128.7 Preparing to unpack .../104-libxrandr2_2%3a1.5.4-1+b3_amd64.deb ...
+#35 128.7 Unpacking libxrandr2:amd64 (2:1.5.4-1+b3) ...
+#35 128.7 Selecting previously unselected package x11-xkb-utils.
+#35 128.7 Preparing to unpack .../105-x11-xkb-utils_7.7+9_amd64.deb ...
+#35 128.7 Unpacking x11-xkb-utils (7.7+9) ...
+#35 128.7 Selecting previously unselected package xfonts-encodings.
+#35 128.7 Preparing to unpack .../106-xfonts-encodings_1%3a1.0.4-2.2_all.deb ...
+#35 128.8 Unpacking xfonts-encodings (1:1.0.4-2.2) ...
+#35 128.8 Selecting previously unselected package xfonts-utils.
+#35 128.8 Preparing to unpack .../107-xfonts-utils_1%3a7.7+7_amd64.deb ...
+#35 128.8 Unpacking xfonts-utils (1:7.7+7) ...
+#35 128.9 Selecting previously unselected package xfonts-scalable.
+#35 128.9 Preparing to unpack .../108-xfonts-scalable_1%3a1.0.3-1.3_all.deb ...
+#35 128.9 Unpacking xfonts-scalable (1:1.0.3-1.3) ...
+#35 128.9 Selecting previously unselected package xserver-common.
+#35 128.9 Preparing to unpack .../109-xserver-common_2%3a21.1.16-1.3+deb13u4_all.deb ...
+#35 128.9 Unpacking xserver-common (2:21.1.16-1.3+deb13u4) ...
+#35 129.0 Selecting previously unselected package xvfb.
+#35 129.0 Preparing to unpack .../110-xvfb_2%3a21.1.16-1.3+deb13u4_amd64.deb ...
+#35 129.0 Unpacking xvfb (2:21.1.16-1.3+deb13u4) ...
+#35 129.1 Setting up libexpat1:amd64 (2.9.0-1~deb13u1) ...
+#35 129.1 Setting up libgraphite2-3:amd64 (1.3.14-2+deb13u1) ...
+#35 129.1 Setting up libpixman-1-0:amd64 (0.44.0-3) ...
+#35 129.1 Setting up libwayland-server0:amd64 (1.23.1-3) ...
+#35 129.1 Setting up libpciaccess0:amd64 (0.17-3+b3) ...
+#35 129.2 Setting up libxau6:amd64 (1:1.0.11-1) ...
+#35 129.2 Setting up libxdmcp6:amd64 (1:1.1.5-1) ...
+#35 129.2 Setting up libkeyutils1:amd64 (1.6.3-6) ...
+#35 129.2 Setting up libxcb1:amd64 (1.17.0-2+b1) ...
+#35 129.2 Setting up libxcb-xfixes0:amd64 (1.17.0-2+b1) ...
+#35 129.2 Setting up libdatrie1:amd64 (0.2.13-3+b1) ...
+#35 129.2 Setting up fonts-noto-color-emoji (2.051-0+deb13u1) ...
+#35 129.3 Setting up libxcb-render0:amd64 (1.17.0-2+b1) ...
+#35 129.3 Setting up libglvnd0:amd64 (1.7.0-1+b2) ...
+#35 129.3 Setting up libxcb-glx0:amd64 (1.17.0-2+b1) ...
+#35 129.3 Setting up libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+#35 129.3 Setting up libedit2:amd64 (3.1-20250104-1) ...
+#35 129.3 Setting up x11-common (1:7.7+24+deb13u1) ...
+#35 129.5 debconf: unable to initialize frontend: Dialog
+#35 129.5 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#35 129.5 debconf: falling back to frontend: Readline
+#35 129.5 debconf: unable to initialize frontend: Readline
+#35 129.5 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8.)
+#35 129.5 debconf: falling back to frontend: Teletype
+#35 129.5 debconf: unable to initialize frontend: Teletype
+#35 129.5 debconf: (This frontend requires a controlling tty.)
+#35 129.5 debconf: falling back to frontend: Noninteractive
+#35 129.5 invoke-rc.d: could not determine current runlevel
+#35 129.6 invoke-rc.d: policy-rc.d denied execution of start.
+#35 129.6 Setting up libsensors-config (1:3.6.2-2) ...
+#35 129.6 Setting up fonts-freefont-ttf (20211204+svn4273-2) ...
+#35 129.6 Setting up xkb-data (2.42-1) ...
+#35 129.6 Setting up libxcb-shm0:amd64 (1.17.0-2+b1) ...
+#35 129.6 Setting up libcom-err2:amd64 (1.47.2-3+b12) ...
+#35 129.6 Setting up libunwind8:amd64 (1.8.1-0.1) ...
+#35 129.7 Setting up libelf1t64:amd64 (0.192-4) ...
+#35 129.7 Setting up libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+#35 129.7 Setting up libxcb-present0:amd64 (1.17.0-2+b1) ...
+#35 129.7 Setting up libasound2-data (1.2.14-1+deb13u1) ...
+#35 129.7 Setting up libfontenc1:amd64 (1:1.1.8-1+b2) ...
+#35 129.7 Setting up libz3-4:amd64 (4.13.3-1) ...
+#35 129.8 Setting up libglib2.0-0t64:amd64 (2.84.4-3~deb13u5) ...
+#35 129.8 No schema files found: doing nothing.
+#35 129.8 Setting up libasound2t64:amd64 (1.2.14-1+deb13u1) ...
+#35 129.8 Setting up fonts-tlwg-loma-otf (1:0.7.3-1) ...
+#35 129.8 Setting up libx11-data (2:1.8.12-1) ...
+#35 129.8 Setting up libnspr4:amd64 (2:4.36-1) ...
+#35 129.8 Setting up libxcb-sync1:amd64 (1.17.0-2+b1) ...
+#35 129.8 Setting up libavahi-common-data:amd64 (0.8-16) ...
+#35 129.9 Setting up libdbus-1-3:amd64 (1.16.6-0+deb13u1) ...
+#35 129.9 Setting up xfonts-encodings (1:1.0.4-2.2) ...
+#35 129.9 Setting up libfribidi0:amd64 (1.0.16-1) ...
+#35 129.9 Setting up libp11-kit0:amd64 (0.25.5-3) ...
+#35 129.9 Setting up libunistring5:amd64 (1.3-2) ...
+#35 129.9 Setting up libpng16-16t64:amd64 (1.6.48-1+deb13u6) ...
+#35 129.9 Setting up libsensors5:amd64 (1:3.6.2-2) ...
+#35 130.0 Setting up libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+#35 130.0 Setting up libvulkan1:amd64 (1.4.309.0-1) ...
+#35 130.0 Setting up fonts-ipafont-gothic (00303-23) ...
+#35 130.0 update-alternatives: using /usr/share/fonts/opentype/ipafont-gothic/ipag.ttf to provide /usr/share/fonts/truetype/fonts-japanese-gothic.ttf (fonts-japanese-gothic.ttf) in auto mode
+#35 130.0 Setting up libxshmfence1:amd64 (1.3.3-1) ...
+#35 130.0 Setting up at-spi2-common (2.56.2-1+deb13u2) ...
+#35 130.0 Setting up libxcb-randr0:amd64 (1.17.0-2+b1) ...
+#35 130.1 Setting up fonts-liberation (1:2.1.5-3) ...
+#35 130.1 Setting up libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+#35 130.1 Setting up libx11-6:amd64 (2:1.8.12-1) ...
+#35 130.1 Setting up libthai-data (0.1.29-2) ...
+#35 130.1 Setting up libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+#35 130.1 Setting up libxkbfile1:amd64 (1:1.1.0-1+b4) ...
+#35 130.1 Setting up libdrm-common (2.4.124-2) ...
+#35 130.2 Setting up libxcomposite1:amd64 (1:0.4.6-1) ...
+#35 130.2 Setting up libxml2:amd64 (2.12.7+dfsg+really2.9.14-2.1+deb13u3) ...
+#35 130.2 Setting up fonts-unifont (1:15.1.01-1) ...
+#35 130.2 Setting up libxkbcommon0:amd64 (1.7.0-2) ...
+#35 130.2 Setting up libxcb-dri3-0:amd64 (1.17.0-2+b1) ...
+#35 130.2 Setting up libllvm19:amd64 (1:19.1.7-3+b1) ...
+#35 130.2 Setting up libx11-xcb1:amd64 (2:1.8.12-1) ...
+#35 130.3 Setting up libice6:amd64 (2:1.1.1-1) ...
+#35 130.3 Setting up libxdamage1:amd64 (1:1.1.6-1+b2) ...
+#35 130.3 Setting up libatk1.0-0t64:amd64 (2.56.2-1+deb13u2) ...
+#35 130.3 Setting up libxpm4:amd64 (1:3.5.17-1+deb13u1) ...
+#35 130.3 Setting up libxrender1:amd64 (1:0.9.12-1) ...
+#35 130.3 Setting up fontconfig-config (2.15.0-2.3) ...
+#35 130.4 debconf: unable to initialize frontend: Dialog
+#35 130.4 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#35 130.4 debconf: falling back to frontend: Readline
+#35 130.4 debconf: unable to initialize frontend: Readline
+#35 130.4 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8.)
+#35 130.4 debconf: falling back to frontend: Teletype
+#35 130.4 debconf: unable to initialize frontend: Teletype
+#35 130.4 debconf: (This frontend requires a controlling tty.)
+#35 130.4 debconf: falling back to frontend: Noninteractive
+#35 130.5 Setting up libavahi-common3:amd64 (0.8-16) ...
+#35 130.5 Setting up libxext6:amd64 (2:1.3.4-1+b3) ...
+#35 130.5 Setting up libidn2-0:amd64 (2.3.8-2) ...
+#35 130.5 Setting up libnss3:amd64 (2:3.110-1+deb13u5) ...
+#35 130.5 Setting up libxxf86vm1:amd64 (1:1.1.4-1+b4) ...
+#35 130.6 Setting up libthai0:amd64 (0.1.29-2+b1) ...
+#35 130.6 Setting up libfreetype6:amd64 (2.13.3+dfsg-1+deb13u2) ...
+#35 130.6 Setting up libxfixes3:amd64 (1:6.0.0-2+b4) ...
+#35 130.6 Setting up libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+#35 130.6 Setting up libxrandr2:amd64 (2:1.5.4-1+b3) ...
+#35 130.6 Setting up libdrm2:amd64 (2.4.124-2) ...
+#35 130.7 Setting up libharfbuzz0b:amd64 (10.2.0-1+deb13u1) ...
+#35 130.7 Setting up libfontconfig1:amd64 (2.15.0-2.3) ...
+#35 130.7 Setting up libsm6:amd64 (2:1.2.6-1) ...
+#35 130.7 Setting up libxfont2:amd64 (1:2.0.6-1+deb13u1) ...
+#35 130.7 Setting up libavahi-client3:amd64 (0.8-16) ...
+#35 130.7 Setting up libdrm-amdgpu1:amd64 (2.4.124-2) ...
+#35 130.7 Setting up libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+#35 130.8 Setting up fontconfig (2.15.0-2.3) ...
+#35 130.8 Regenerating fonts cache... done.
+#35 132.9 Setting up libxi6:amd64 (2:1.8.2-1) ...
+#35 132.9 Setting up libpango-1.0-0:amd64 (1.56.3-1) ...
+#35 132.9 Setting up libdrm-intel1:amd64 (2.4.124-2) ...
+#35 132.9 Setting up fonts-wqy-zenhei (0.9.45-8) ...
+#35 133.1 Setting up xfonts-utils (1:7.7+7) ...
+#35 133.1 Setting up libcairo2:amd64 (1.18.4-1+b1) ...
+#35 133.1 Setting up libatspi2.0-0t64:amd64 (2.56.2-1+deb13u2) ...
+#35 133.1 Setting up libxt6t64:amd64 (1:1.2.1-1.2+b2) ...
+#35 133.1 Setting up libcups2t64:amd64 (2.4.10-3+deb13u2) ...
+#35 133.2 Setting up xfonts-scalable (1:1.0.3-1.3) ...
+#35 133.2 Setting up libatk-bridge2.0-0t64:amd64 (2.56.2-1+deb13u2) ...
+#35 133.2 Setting up mesa-libgallium:amd64 (25.0.7-2+deb13u1) ...
+#35 133.2 Setting up libxmu6:amd64 (2:1.1.3-3+b4) ...
+#35 133.3 Setting up libgbm1:amd64 (25.0.7-2+deb13u1) ...
+#35 133.3 Setting up libgl1-mesa-dri:amd64 (25.0.7-2+deb13u1) ...
+#35 133.3 Setting up libxaw7:amd64 (2:1.0.16-1) ...
+#35 133.3 Setting up libglx-mesa0:amd64 (25.0.7-2+deb13u1) ...
+#35 133.3 Setting up libglx0:amd64 (1.7.0-1+b2) ...
+#35 133.3 Setting up x11-xkb-utils (7.7+9) ...
+#35 133.3 Setting up libgl1:amd64 (1.7.0-1+b2) ...
+#35 133.4 Setting up xserver-common (2:21.1.16-1.3+deb13u4) ...
+#35 133.4 Setting up xvfb (2:21.1.16-1.3+deb13u4) ...
+#35 133.4 Processing triggers for libc-bin (2.41-12+deb13u6) ...
+#35 DONE 133.9s
+
+#36 [backend  7/10] RUN python -m playwright install --only-shell chromium
+#36 0.818 Downloading Chrome Headless Shell 161.0.8219.4 (playwright chromium-headless-shell v1260) from https://cdn.playwright.dev/builds/cft/161.0.8219.4/linux64/chrome-headless-shell-linux64.zip
+#36 2.541 |                                                                                |   0% of 131.6 MiB
+#36 5.717 |■■■■■■■■                                                                        |  10% of 131.6 MiB
+#36 9.933 |■■■■■■■■■■■■■■■■                                                                |  20% of 131.6 MiB
+#36 11.00 |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 131.6 MiB
+#36 12.16 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 131.6 MiB
+#36 13.62 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 131.6 MiB
+#36 15.05 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 131.6 MiB
+#36 17.48 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 131.6 MiB
+#36 19.31 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 131.6 MiB
+#36 20.81 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 131.6 MiB
+#36 22.24 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 131.6 MiB
+#36 25.68 Chrome Headless Shell 161.0.8219.4 (playwright chromium-headless-shell v1260) downloaded to /opt/browser/chromium_headless_shell-1260
+#36 25.69 Downloading FFmpeg (playwright ffmpeg v1013) from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1013/ffmpeg-linux.zip
+#36 28.37 |                                                                                |   0% of 2.2 MiB
+#36 28.59 |■■■■■■■■                                                                        |  10% of 2.2 MiB
+#36 28.76 |■■■■■■■■■■■■■■■■                                                                |  20% of 2.2 MiB
+#36 28.78 |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 2.2 MiB
+#36 28.90 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 2.2 MiB
+#36 28.96 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 2.2 MiB
+#36 29.01 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 2.2 MiB
+#36 29.03 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 2.2 MiB
+#36 29.03 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 2.2 MiB
+#36 29.09 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.2 MiB
+#36 29.13 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.2 MiB
+#36 29.20 FFmpeg (playwright ffmpeg v1013) downloaded to /opt/browser/ffmpeg-1013
+#36 DONE 29.5s
+
+#37 [backend  8/10] COPY *.py alembic.ini ./
+#37 DONE 0.1s
+
+#38 [backend  9/10] COPY migrations migrations
+#38 DONE 0.1s
+
+#39 [backend 10/10] RUN useradd --create-home agazhi
+#39 DONE 0.3s
+
+#40 [backend] exporting to image
+#40 exporting layers
+#40 exporting layers 12.2s done
+#40 exporting manifest sha256:71f1ca11e2ed66a43ad934da7464435d4ed76f3322190bee932c02ee9436cbc1 0.0s done
+#40 exporting config sha256:228f57f4e662b66787ab896b6d0337dde057c65685a40ad61bee69e830c1ae99 0.0s done
+#40 exporting attestation manifest sha256:4578de5540110b7ac13d3df6baab132dfd24bbb5104453456152dec16eff740f 0.0s done
+#40 exporting manifest list sha256:16c77328c1c9cc4c339994450a74c76dcc5bcce4ee478b0f96a13130ba6a8d7d 0.0s done
+#40 naming to docker.io/library/agazhi_verify-backend:latest done
+#40 unpacking to docker.io/library/agazhi_verify-backend:latest
+#40 unpacking to docker.io/library/agazhi_verify-backend:latest 14.2s done
+#40 DONE 26.5s
+
+#41 [backend] resolving provenance for metadata file
+#41 DONE 0.0s
+ Image agazhi_verify-shop-a Built 
+ Image agazhi_verify-shop-b Built 
+ Image agazhi_verify-backend Built 
+ Image agazhi_verify-frontend Built 
+ Network agazhi_verify_default Creating 
+ Volume agazhi_verify_records Creating 
+ Volume agazhi_verify_records Creating 
+ Network agazhi_verify_default Creating 
+ Volume agazhi_verify_records Created 
+ Volume agazhi_verify_records Created 
+ Network agazhi_verify_default Created 
+ Network agazhi_verify_default Created 
+ Container agazhi_verify-db-1 Creating 
+ Container agazhi_verify-shop-a-1 Creating 
+ Container agazhi_verify-shop-b-1 Creating 
+ Container agazhi_verify-shop-b-1 Created 
+ Container agazhi_verify-shop-a-1 Created 
+ Container agazhi_verify-db-1 Created 
+ Container agazhi_verify-backend-1 Creating 
+ Container agazhi_verify-backend-1 Created 
+ Container agazhi_verify-frontend-1 Creating 
+ Container agazhi_verify-frontend-1 Created 
+ Container agazhi_verify-shop-a-1 Starting 
+ Container agazhi_verify-shop-b-1 Starting 
+ Container agazhi_verify-db-1 Starting 
+ Container agazhi_verify-shop-a-1 Started 
+ Container agazhi_verify-shop-b-1 Started 
+ Container agazhi_verify-db-1 Started 
+ Container agazhi_verify-db-1 Waiting 
+ Container agazhi_verify-db-1 Healthy 
+ Container agazhi_verify-backend-1 Starting 
+ Container agazhi_verify-backend-1 Started 
+ Container agazhi_verify-backend-1 Waiting 
+ Container agazhi_verify-backend-1 Healthy 
+ Container agazhi_verify-frontend-1 Starting 
+ Container agazhi_verify-frontend-1 Started 
+ Container agazhi_verify-frontend-1 Waiting 
+ Container agazhi_verify-shop-a-1 Waiting 
+ Container agazhi_verify-shop-b-1 Waiting 
+ Container agazhi_verify-db-1 Waiting 
+ Container agazhi_verify-backend-1 Waiting 
+ Container agazhi_verify-backend-1 Healthy 
+ Container agazhi_verify-shop-b-1 Healthy 
+ Container agazhi_verify-db-1 Healthy 
+ Container agazhi_verify-shop-a-1 Healthy 
+ Container agazhi_verify-frontend-1 Healthy 

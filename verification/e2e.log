@@ -1,0 +1,21 @@
+127.0.0.1 - - [27/Dec/2026 20:41:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:41:41] "GET / HTTP/1.1" 200 -
+Lab A passed
+Lab B passed
+127.0.0.1 - - [27/Dec/2026 20:41:48] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:41:49] "GET /details HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:41:49] "POST /reply HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:41:51] "GET /?alt HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:41:52] "GET /details?alt HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:41:52] "POST /reply HTTP/1.1" 200 -
+Shop A passed
+127.0.0.1 - - [27/Dec/2026 20:41:54] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:41:55] "POST /reply HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:41:57] "GET /?alt HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:41:58] "POST /reply HTTP/1.1" 200 -
+Shop B passed
+pdf passed
+csv passed
+xlsx passed
+zip passed
+Local browser workflow passed

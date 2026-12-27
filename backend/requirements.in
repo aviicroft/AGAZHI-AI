@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+httpx
+argon2-cffi
+PyJWT
+psycopg[binary]
+reportlab
+openpyxl
+pypdf
+pytest
+pytest-asyncio
+pytest-cov
+playwright
+python-dotenv
+

@@ -1,0 +1,59 @@
+# Acceptance checklist
+
+- [ ] A · Approved multi-platform engagement — Two provider demonstrations
+- [ ] Ba · Messaging connectivity — Provider accounts and permissions
+- [x] Bb · Adaptive storefronts
+- [ ] Bc · Case and scope — Permitted actions fixed by channel, escalation text advisory
+- [ ] Bd · Autonomous conversation — OpenAI account and adaptive live trial
+- [ ] Be · Four coordinated agents — Rule functions verified locally, autonomous coordination unverified
+- [ ] Bf · Source-linked extraction — Label-based coverage only, no semantic model extraction
+- [ ] Bg · Correlation — Cross-case matching limited to exact values
+- [ ] Bh · Behaviour — Keyword rules only, full categories untested
+- [ ] Bi · Dashboard — No live delivery or provider alerts
+- [ ] Bj · Intervention — Manual outbound limited to local labs
+- [ ] Bk · Account profiles — Projection only, incomplete summary and profile review tests
+- [ ] Bl · Evidence preservation — No attachment storage or delivery reconciliation
+- [x] Bm · Reports
+- [ ] Bn · Connector interface — Partial capabilities and unconnected X transport
+- [x] C1 · Case reference
+- [x] C2 · Platform
+- [x] C3 · Account identifier
+- [ ] C4 · Integration status — No live verification lifecycle
+- [x] C5 · Conversation status
+- [x] C6 · History
+- [ ] C7 · AI actions — Fixture decisions only
+- [x] C8 · Extracted identifiers
+- [x] C9 · Associated accounts
+- [ ] C10 · Fraud classification — Keyword detection
+- [ ] C11 · Behavioural findings — Limited patterns
+- [ ] C12 · Identity information — Labelled synthetic claims only
+- [x] C13 · Evidence reference
+- [ ] C14 · AI assessment — No model assessment stored
+- [x] C15 · Human verification
+- [x] C16 · Remarks
+- [x] C17 · Report export
+- [ ] D1 · Real integrations — No live credentials
+- [ ] D2 · Supported APIs — Account grants unverified
+- [ ] D3 · Consent and test scope — External consent must be attested independently
+- [x] D4 · Initial approval
+- [ ] D5 · Respect restrictions — Live provider limits unverified
+- [ ] D6 · Prohibited actions — No comprehensive adversarial review
+- [x] D7 · Supported leads
+- [x] D8 · Separate originals
+- [ ] D9 · Information protection — Hosting encryption and formal review pending
+- [ ] D10 · Unavailable status — Granular live status and provider error reporting incomplete
+- [ ] E1 · Two live channels and two shops — Real accounts, model and ingress
+- [ ] E2 · Unexpected AI turn — Approved model access
+- [x] E3 · Multiple indicators
+- [x] E4 · Shared identifier
+- [x] E5 · Pause and review
+- [x] E6 · Export and verify
+- [ ] F1 · Source and application — Live workflows pending
+- [x] F2 · Setup
+- [ ] F3 · Connectors — Missing history and attachment coverage
+- [ ] F4 · API details — Account-specific grants unverified
+- [ ] F5 · Live proof — Live accounts unavailable
+- [ ] F6 · Test accounts — Live participants pending
+- [x] F7 · Samples
+- [x] F8 · Example report
+- [x] F9 · Limitations
